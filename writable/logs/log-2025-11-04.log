@@ -1,0 +1,739 @@
+ERROR - 2025-11-04 02:15:49 --> mysqli_sql_exception: Can't create table `posyandu`.`chat_history` (errno: 150 "Foreign key constraint is incorrectly formed") in C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `c...', 0)
+#1 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `c...')
+#2 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `c...')
+#3 C:\Users\User\Music\posyandu - Copy\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `c...')
+#4 C:\Users\User\Music\posyandu - Copy\app\Database\Migrations\2025-11-04-021336_CreateChatHistoryTable.php(41): CodeIgniter\Database\Forge->createTable('chat_history')
+#5 C:\Users\User\Music\posyandu - Copy\system\Database\MigrationRunner.php(876): App\Database\Migrations\CreateChatHistoryTable->up()
+#6 C:\Users\User\Music\posyandu - Copy\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 C:\Users\User\Music\posyandu - Copy\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\Users\User\Music\posyandu - Copy\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 C:\Users\User\Music\posyandu - Copy\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 C:\Users\User\Music\posyandu - Copy\system\Boot.php(360): CodeIgniter\CLI\Console->run()
+#11 C:\Users\User\Music\posyandu - Copy\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\Users\User\Music\posyandu - Copy\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-11-04 02:16:44 --> mysqli_sql_exception: Can't create table `posyandu`.`chat_history` (errno: 150 "Foreign key constraint is incorrectly formed") in C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `c...', 0)
+#1 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `c...')
+#2 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `c...')
+#3 C:\Users\User\Music\posyandu - Copy\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `c...')
+#4 C:\Users\User\Music\posyandu - Copy\app\Database\Migrations\2025-11-04-021336_CreateChatHistoryTable.php(41): CodeIgniter\Database\Forge->createTable('chat_history')
+#5 C:\Users\User\Music\posyandu - Copy\system\Database\MigrationRunner.php(876): App\Database\Migrations\CreateChatHistoryTable->up()
+#6 C:\Users\User\Music\posyandu - Copy\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 C:\Users\User\Music\posyandu - Copy\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\Users\User\Music\posyandu - Copy\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 C:\Users\User\Music\posyandu - Copy\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 C:\Users\User\Music\posyandu - Copy\system\Boot.php(360): CodeIgniter\CLI\Console->run()
+#11 C:\Users\User\Music\posyandu - Copy\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\Users\User\Music\posyandu - Copy\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+DEBUG - 2025-11-04 02:26:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 02:26:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 02:26:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 02:26:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 02:26:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 02:31:10 --> mysqli_sql_exception: Unknown column 'role' in 'field list' in C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ch...', 0)
+#1 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ch...')
+#2 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ch...')
+#3 C:\Users\User\Music\posyandu - Copy\system\Database\BaseBuilder.php(1841): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ch...', NULL, false)
+#4 C:\Users\User\Music\posyandu - Copy\system\Database\BaseBuilder.php(2230): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+#5 C:\Users\User\Music\posyandu - Copy\app\Database\Seeds\TestChatHistory.php(38): CodeIgniter\Database\BaseBuilder->insertBatch(Array)
+#6 C:\Users\User\Music\posyandu - Copy\system\Database\Seeder.php(149): App\Database\Seeds\TestChatHistory->run()
+#7 C:\Users\User\Music\posyandu - Copy\system\Commands\Database\Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#8 C:\Users\User\Music\posyandu - Copy\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Seed->run(Array)
+#9 C:\Users\User\Music\posyandu - Copy\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#10 C:\Users\User\Music\posyandu - Copy\system\Boot.php(360): CodeIgniter\CLI\Console->run()
+#11 C:\Users\User\Music\posyandu - Copy\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\Users\User\Music\posyandu - Copy\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-11-04 02:31:34 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`posyandu`.`chat_history`, CONSTRAINT `chat_history_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id_user`) ON DELETE CASCADE ON UPDATE CASCADE) in C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ch...', 0)
+#1 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ch...')
+#2 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ch...')
+#3 C:\Users\User\Music\posyandu - Copy\system\Database\BaseBuilder.php(1841): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ch...', NULL, false)
+#4 C:\Users\User\Music\posyandu - Copy\system\Database\BaseBuilder.php(2230): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+#5 C:\Users\User\Music\posyandu - Copy\app\Database\Seeds\TestChatHistory.php(38): CodeIgniter\Database\BaseBuilder->insertBatch(Array)
+#6 C:\Users\User\Music\posyandu - Copy\system\Database\Seeder.php(149): App\Database\Seeds\TestChatHistory->run()
+#7 C:\Users\User\Music\posyandu - Copy\system\Commands\Database\Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#8 C:\Users\User\Music\posyandu - Copy\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Seed->run(Array)
+#9 C:\Users\User\Music\posyandu - Copy\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#10 C:\Users\User\Music\posyandu - Copy\system\Boot.php(360): CodeIgniter\CLI\Console->run()
+#11 C:\Users\User\Music\posyandu - Copy\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\Users\User\Music\posyandu - Copy\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+DEBUG - 2025-11-04 03:10:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 03:10:24 --> CSRF token verified.
+DEBUG - 2025-11-04 03:10:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 03:10:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 03:13:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 03:13:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 03:13:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 03:13:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 03:13:40 --> CSRF token verified.
+DEBUG - 2025-11-04 03:13:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 03:13:40 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') VALUES (NULL, 'user', 'halo', '2025-11-04 03:13:40', '2025-11-04 03:13:40')' at line 1 in C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ch...', 0)
+#1 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ch...')
+#2 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ch...')
+#3 C:\Users\User\Music\posyandu - Copy\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ch...', Array, false)
+#4 C:\Users\User\Music\posyandu - Copy\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\User\Music\posyandu - Copy\system\BaseModel.php(843): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\User\Music\posyandu - Copy\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\User\Music\posyandu - Copy\app\Models\ChatHistoryModel.php(27): CodeIgniter\Model->insert(Array)
+#8 C:\Users\User\Music\posyandu - Copy\app\Controllers\Chatbot.php(47): App\Models\ChatHistoryModel->saveMessage(NULL, 'user', 'halo')
+#9 C:\Users\User\Music\posyandu - Copy\system\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+#10 C:\Users\User\Music\posyandu - Copy\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#11 C:\Users\User\Music\posyandu - Copy\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\Users\User\Music\posyandu - Copy\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 C:\Users\User\Music\posyandu - Copy\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 C:\Users\User\Music\posyandu - Copy\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 C:\Users\User\Music\posyandu - Copy\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#16 {main}
+CRITICAL - 2025-11-04 03:13:40 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') VALUES (NULL, 'user', 'halo', '2025-11-04 03:13:40', '2025-11-04 03:13:40')' at line 1
+[Method: POST, Route: chatbot/send_message]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (:user_id:, :role:, :message:, :created_at:, ::)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Models\ChatHistoryModel.php(27): CodeIgniter\Model->insert([...])
+ 6 APPPATH\Controllers\Chatbot.php(47): App\Models\ChatHistoryModel->saveMessage(null, 'user', 'halo')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+CRITICAL - 2025-11-04 03:13:40 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') VALUES (NULL, 'user', 'halo', '2025-11-04 03:13:40', '2025-11-04 03:13:40')' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (NULL, \'user\', \'halo\', \'2025-11-04 03:13:40\', \'2025-11-04 03:13:40\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (NULL, \'user\', \'halo\', \'2025-11-04 03:13:40\', \'2025-11-04 03:13:40\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (:user_id:, :role:, :message:, :created_at:, ::)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Models\ChatHistoryModel.php(27): CodeIgniter\Model->insert([...])
+ 8 APPPATH\Controllers\Chatbot.php(47): App\Models\ChatHistoryModel->saveMessage(null, 'user', 'halo')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+CRITICAL - 2025-11-04 03:13:40 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') VALUES (NULL, 'user', 'halo', '2025-11-04 03:13:40', '2025-11-04 03:13:40')' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (NULL, \'user\', \'halo\', \'2025-11-04 03:13:40\', \'2025-11-04 03:13:40\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (NULL, \'user\', \'halo\', \'2025-11-04 03:13:40\', \'2025-11-04 03:13:40\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (NULL, \'user\', \'halo\', \'2025-11-04 03:13:40\', \'2025-11-04 03:13:40\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (:user_id:, :role:, :message:, :created_at:, ::)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Models\ChatHistoryModel.php(27): CodeIgniter\Model->insert([...])
+ 9 APPPATH\Controllers\Chatbot.php(47): App\Models\ChatHistoryModel->saveMessage(null, 'user', 'halo')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+CRITICAL - 2025-11-04 03:17:00 --> CodeIgniter\Security\Exceptions\SecurityException: The action you requested is not allowed.
+[Method: POST, Route: chatbot/send_message]
+in SYSTEMPATH\Security\Security.php on line 262.
+ 1 SYSTEMPATH\Security\Security.php(262): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+ 2 SYSTEMPATH\Filters\CSRF.php(52): CodeIgniter\Security\Security->verify(Object(CodeIgniter\HTTP\IncomingRequest))
+ 3 SYSTEMPATH\Filters\Filters.php(241): CodeIgniter\Filters\CSRF->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 4 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+ 5 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('chatbot/send_message', 'before')
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+DEBUG - 2025-11-04 03:17:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 03:17:52 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') VALUES (NULL, 'user', 'Hello', '2025-11-04 03:17:52', '2025-11-04 03:17:52')' at line 1 in C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ch...', 0)
+#1 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ch...')
+#2 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ch...')
+#3 C:\Users\User\Music\posyandu - Copy\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ch...', Array, false)
+#4 C:\Users\User\Music\posyandu - Copy\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\User\Music\posyandu - Copy\system\BaseModel.php(843): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\User\Music\posyandu - Copy\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\User\Music\posyandu - Copy\app\Models\ChatHistoryModel.php(27): CodeIgniter\Model->insert(Array)
+#8 C:\Users\User\Music\posyandu - Copy\app\Controllers\Chatbot.php(47): App\Models\ChatHistoryModel->saveMessage(NULL, 'user', 'Hello')
+#9 C:\Users\User\Music\posyandu - Copy\system\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+#10 C:\Users\User\Music\posyandu - Copy\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#11 C:\Users\User\Music\posyandu - Copy\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\Users\User\Music\posyandu - Copy\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 C:\Users\User\Music\posyandu - Copy\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 C:\Users\User\Music\posyandu - Copy\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 C:\Users\User\Music\posyandu - Copy\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#16 {main}
+CRITICAL - 2025-11-04 03:17:52 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') VALUES (NULL, 'user', 'Hello', '2025-11-04 03:17:52', '2025-11-04 03:17:52')' at line 1
+[Method: POST, Route: chatbot/send_message]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (:user_id:, :role:, :message:, :created_at:, ::)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Models\ChatHistoryModel.php(27): CodeIgniter\Model->insert([...])
+ 6 APPPATH\Controllers\Chatbot.php(47): App\Models\ChatHistoryModel->saveMessage(null, 'user', 'Hello')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+CRITICAL - 2025-11-04 03:17:52 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') VALUES (NULL, 'user', 'Hello', '2025-11-04 03:17:52', '2025-11-04 03:17:52')' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (NULL, \'user\', \'Hello\', \'2025-11-04 03:17:52\', \'2025-11-04 03:17:52\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (NULL, \'user\', \'Hello\', \'2025-11-04 03:17:52\', \'2025-11-04 03:17:52\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (:user_id:, :role:, :message:, :created_at:, ::)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Models\ChatHistoryModel.php(27): CodeIgniter\Model->insert([...])
+ 8 APPPATH\Controllers\Chatbot.php(47): App\Models\ChatHistoryModel->saveMessage(null, 'user', 'Hello')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+CRITICAL - 2025-11-04 03:17:52 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') VALUES (NULL, 'user', 'Hello', '2025-11-04 03:17:52', '2025-11-04 03:17:52')' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (NULL, \'user\', \'Hello\', \'2025-11-04 03:17:52\', \'2025-11-04 03:17:52\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (NULL, \'user\', \'Hello\', \'2025-11-04 03:17:52\', \'2025-11-04 03:17:52\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (NULL, \'user\', \'Hello\', \'2025-11-04 03:17:52\', \'2025-11-04 03:17:52\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (:user_id:, :role:, :message:, :created_at:, ::)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Models\ChatHistoryModel.php(27): CodeIgniter\Model->insert([...])
+ 9 APPPATH\Controllers\Chatbot.php(47): App\Models\ChatHistoryModel->saveMessage(null, 'user', 'Hello')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+DEBUG - 2025-11-04 03:37:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 03:37:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 03:37:40 --> CSRF token verified.
+DEBUG - 2025-11-04 03:37:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 03:37:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 03:37:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 03:37:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 03:37:50 --> CSRF token verified.
+DEBUG - 2025-11-04 03:37:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 03:37:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 03:39:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 03:39:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 03:39:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 03:39:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 03:44:41 --> mysqli_sql_exception: Can't create table `posyandu`.`chat_history` (errno: 150 "Foreign key constraint is incorrectly formed") in C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `c...', 0)
+#1 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `c...')
+#2 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `c...')
+#3 C:\Users\User\Music\posyandu - Copy\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `c...')
+#4 C:\Users\User\Music\posyandu - Copy\app\Database\Migrations\2025-11-04-030000_CreateChatHistoryTable.php(40): CodeIgniter\Database\Forge->createTable('chat_history')
+#5 C:\Users\User\Music\posyandu - Copy\system\Database\MigrationRunner.php(876): App\Database\Migrations\CreateChatHistoryTable->up()
+#6 C:\Users\User\Music\posyandu - Copy\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 C:\Users\User\Music\posyandu - Copy\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\Users\User\Music\posyandu - Copy\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 C:\Users\User\Music\posyandu - Copy\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 C:\Users\User\Music\posyandu - Copy\system\Boot.php(360): CodeIgniter\CLI\Console->run()
+#11 C:\Users\User\Music\posyandu - Copy\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\Users\User\Music\posyandu - Copy\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+DEBUG - 2025-11-04 03:45:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 03:45:47 --> Chatbot::sendMessage called
+DEBUG - 2025-11-04 03:45:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 03:45:47 --> Chatbot::sendMessage - User message: halo
+DEBUG - 2025-11-04 03:45:47 --> Chatbot::sendMessage - User message saved
+DEBUG - 2025-11-04 03:45:47 --> Chatbot::sendMessage - Retrieved 1 history messages
+DEBUG - 2025-11-04 03:45:47 --> Chatbot::sendMessage - Calling OpenRouterService
+DEBUG - 2025-11-04 03:45:47 --> OpenRouterService::sendMessage called with message: halo
+DEBUG - 2025-11-04 03:45:47 --> OpenRouterService::sendMessage - Request data: {"model":"gpt-3.5-turbo","messages":[{"role":"user","content":"halo"},{"role":"user","content":"halo"}]}
+DEBUG - 2025-11-04 03:45:48 --> OpenRouterService::sendMessage - HTTP Code: 401
+DEBUG - 2025-11-04 03:45:48 --> OpenRouterService::sendMessage - Raw response: {"error":{"message":"User not found.","code":401}}
+ERROR - 2025-11-04 03:45:48 --> OpenRouterService::sendMessage - HTTP Error 401: {"error":{"message":"User not found.","code":401}}
+DEBUG - 2025-11-04 03:45:48 --> Chatbot::sendMessage - AI Response: Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi.
+DEBUG - 2025-11-04 03:45:48 --> Chatbot::sendMessage - AI response saved
+DEBUG - 2025-11-04 04:00:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:00:16 --> Chatbot::sendMessage called
+DEBUG - 2025-11-04 04:00:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:00:16 --> Chatbot::sendMessage - User message: haaalo
+DEBUG - 2025-11-04 04:00:16 --> Chatbot::sendMessage - User message saved
+DEBUG - 2025-11-04 04:00:16 --> Chatbot::sendMessage - Retrieved 3 history messages
+DEBUG - 2025-11-04 04:00:16 --> Chatbot::sendMessage - Calling OpenRouterService
+DEBUG - 2025-11-04 04:00:16 --> OpenRouterService::sendMessage called with message: haaalo
+DEBUG - 2025-11-04 04:00:16 --> OpenRouterService::sendMessage - Request data: {"model":"gpt-3.5-turbo","messages":[{"role":"user","content":"halo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"haaalo"},{"role":"user","content":"haaalo"}]}
+DEBUG - 2025-11-04 04:00:23 --> OpenRouterService::sendMessage - HTTP Code: 401
+DEBUG - 2025-11-04 04:00:23 --> OpenRouterService::sendMessage - Raw response: {"error":{"message":"User not found.","code":401}}
+ERROR - 2025-11-04 04:00:23 --> OpenRouterService::sendMessage - HTTP Error 401: {"error":{"message":"User not found.","code":401}}
+DEBUG - 2025-11-04 04:00:23 --> Chatbot::sendMessage - AI Response: Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi.
+DEBUG - 2025-11-04 04:00:23 --> Chatbot::sendMessage - AI response saved
+DEBUG - 2025-11-04 04:02:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 04:02:30 --> CSRF token verified.
+DEBUG - 2025-11-04 04:02:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:02:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:02:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:02:36 --> Chatbot::sendMessage called
+DEBUG - 2025-11-04 04:02:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:02:36 --> Chatbot::sendMessage - User message: halo
+DEBUG - 2025-11-04 04:02:36 --> Chatbot::sendMessage - User message saved
+DEBUG - 2025-11-04 04:02:36 --> Chatbot::sendMessage - Retrieved 5 history messages
+DEBUG - 2025-11-04 04:02:36 --> Chatbot::sendMessage - Calling OpenRouterService
+DEBUG - 2025-11-04 04:02:36 --> OpenRouterService::sendMessage called with message: halo
+DEBUG - 2025-11-04 04:02:36 --> OpenRouterService::sendMessage - Request data: {"model":"gpt-3.5-turbo","messages":[{"role":"user","content":"halo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"haaalo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"halo"},{"role":"user","content":"halo"}]}
+DEBUG - 2025-11-04 04:02:38 --> OpenRouterService::sendMessage - HTTP Code: 401
+DEBUG - 2025-11-04 04:02:38 --> OpenRouterService::sendMessage - Raw response: {"error":{"message":"User not found.","code":401}}
+ERROR - 2025-11-04 04:02:38 --> OpenRouterService::sendMessage - HTTP Error 401: {"error":{"message":"User not found.","code":401}}
+DEBUG - 2025-11-04 04:02:38 --> Chatbot::sendMessage - AI Response: Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi.
+DEBUG - 2025-11-04 04:02:38 --> Chatbot::sendMessage - AI response saved
+DEBUG - 2025-11-04 04:04:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:04:33 --> Chatbot::sendMessage called
+DEBUG - 2025-11-04 04:04:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:04:33 --> Chatbot::sendMessage - User message: halo
+DEBUG - 2025-11-04 04:04:33 --> Chatbot::sendMessage - User message saved
+DEBUG - 2025-11-04 04:04:33 --> Chatbot::sendMessage - Retrieved 7 history messages
+DEBUG - 2025-11-04 04:04:33 --> Chatbot::sendMessage - Calling OpenRouterService
+DEBUG - 2025-11-04 04:04:33 --> OpenRouterService::sendMessage called with message: halo
+DEBUG - 2025-11-04 04:04:33 --> OpenRouterService::sendMessage - Request data: {"model":"gpt-3.5-turbo","messages":[{"role":"user","content":"halo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"haaalo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"halo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"halo"},{"role":"user","content":"halo"}]}
+DEBUG - 2025-11-04 04:04:43 --> OpenRouterService::sendMessage - HTTP Code: 401
+DEBUG - 2025-11-04 04:04:43 --> OpenRouterService::sendMessage - Raw response: {"error":{"message":"User not found.","code":401}}
+ERROR - 2025-11-04 04:04:43 --> OpenRouterService::sendMessage - HTTP Error 401: {"error":{"message":"User not found.","code":401}}
+DEBUG - 2025-11-04 04:04:44 --> Chatbot::sendMessage - AI Response: Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi.
+DEBUG - 2025-11-04 04:04:44 --> Chatbot::sendMessage - AI response saved
+DEBUG - 2025-11-04 04:09:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:09:34 --> Chatbot::sendMessage called
+DEBUG - 2025-11-04 04:09:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:09:34 --> Chatbot::sendMessage - User message: haloo
+DEBUG - 2025-11-04 04:09:34 --> Chatbot::sendMessage - User message saved
+DEBUG - 2025-11-04 04:09:34 --> Chatbot::sendMessage - Retrieved 9 history messages
+DEBUG - 2025-11-04 04:09:34 --> Chatbot::sendMessage - Calling OpenRouterService
+DEBUG - 2025-11-04 04:09:34 --> OpenRouterService::sendMessage called with message: haloo
+DEBUG - 2025-11-04 04:09:34 --> OpenRouterService::sendMessage - Request data: {"model":"gpt-3.5-turbo","messages":[{"role":"user","content":"halo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"haaalo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"halo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"halo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"haloo"},{"role":"user","content":"haloo"}]}
+DEBUG - 2025-11-04 04:09:35 --> OpenRouterService::sendMessage - HTTP Code: 401
+DEBUG - 2025-11-04 04:09:35 --> OpenRouterService::sendMessage - Raw response: {"error":{"message":"User not found.","code":401}}
+ERROR - 2025-11-04 04:09:35 --> OpenRouterService::sendMessage - HTTP Error 401: {"error":{"message":"User not found.","code":401}}
+DEBUG - 2025-11-04 04:09:35 --> Chatbot::sendMessage - AI Response: Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi.
+DEBUG - 2025-11-04 04:09:35 --> Chatbot::sendMessage - AI response saved
+DEBUG - 2025-11-04 04:13:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:13:19 --> Chatbot::sendMessage called
+DEBUG - 2025-11-04 04:13:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:13:19 --> Chatbot::sendMessage - User message: halo
+DEBUG - 2025-11-04 04:13:19 --> Chatbot::sendMessage - User message saved
+DEBUG - 2025-11-04 04:13:19 --> Chatbot::sendMessage - Retrieved 10 history messages
+DEBUG - 2025-11-04 04:13:19 --> Chatbot::sendMessage - Calling OpenRouterService
+DEBUG - 2025-11-04 04:13:19 --> OpenRouterService::sendMessage called with message: halo
+DEBUG - 2025-11-04 04:13:19 --> OpenRouterService::sendMessage - Request data: {"model":"gpt-3.5-turbo","messages":[{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"haaalo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"halo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"halo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"haloo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"halo"},{"role":"user","content":"halo"}]}
+DEBUG - 2025-11-04 04:13:22 --> OpenRouterService::sendMessage - HTTP Code: 401
+DEBUG - 2025-11-04 04:13:22 --> OpenRouterService::sendMessage - Raw response: {"error":{"message":"User not found.","code":401}}
+ERROR - 2025-11-04 04:13:22 --> OpenRouterService::sendMessage - HTTP Error 401: {"error":{"message":"User not found.","code":401}}
+DEBUG - 2025-11-04 04:13:22 --> Chatbot::sendMessage - AI Response: Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi.
+DEBUG - 2025-11-04 04:13:22 --> Chatbot::sendMessage - AI response saved
+DEBUG - 2025-11-04 04:16:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 04:16:46 --> CSRF token verified.
+DEBUG - 2025-11-04 04:16:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:16:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:16:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:16:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 04:17:04 --> CSRF token verified.
+DEBUG - 2025-11-04 04:17:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:17:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:17:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:17:20 --> Chatbot::sendMessage called
+DEBUG - 2025-11-04 04:17:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:17:20 --> Chatbot::sendMessage - User message: haloooo
+DEBUG - 2025-11-04 04:17:20 --> Chatbot::sendMessage - User message saved
+DEBUG - 2025-11-04 04:17:20 --> Chatbot::sendMessage - Retrieved 10 history messages
+DEBUG - 2025-11-04 04:17:20 --> Chatbot::sendMessage - Calling OpenRouterService
+DEBUG - 2025-11-04 04:17:20 --> 🧠 OpenRouterService::sendMessage dipanggil dengan pesan: haloooo
+DEBUG - 2025-11-04 04:17:20 --> 📤 OpenRouterService - Headers: ["Content-Type: application\/json","Authorization: Bearer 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","HTTP-Referer: http:\/\/localhost:8080\/","X-Title: Posyandu Chatbot"]
+DEBUG - 2025-11-04 04:17:20 --> 📦 OpenRouterService - Payload: {"model":"gpt-3.5-turbo","messages":[{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"halo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"halo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"haloo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"halo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"haloooo"},{"role":"user","content":"haloooo"}]}
+DEBUG - 2025-11-04 04:17:23 --> 📥 Response Code: 401 | Response: {"error":{"message":"User not found.","code":401}}
+DEBUG - 2025-11-04 04:17:23 --> Chatbot::sendMessage - AI Response: ⚠️ API key atau header OpenRouter tidak valid. Pastikan environment disetel dengan benar.
+DEBUG - 2025-11-04 04:17:23 --> Chatbot::sendMessage - AI response saved
+DEBUG - 2025-11-04 04:20:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:20:20 --> Chatbot::sendMessage called
+DEBUG - 2025-11-04 04:20:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:20:20 --> Chatbot::sendMessage - User message: hi
+DEBUG - 2025-11-04 04:20:20 --> Chatbot::sendMessage - User message saved
+DEBUG - 2025-11-04 04:20:20 --> Chatbot::sendMessage - Retrieved 10 history messages
+DEBUG - 2025-11-04 04:20:20 --> Chatbot::sendMessage - Calling OpenRouterService
+DEBUG - 2025-11-04 04:20:20 --> 🧠 OpenRouterService::sendMessage dipanggil dengan pesan: hi
+DEBUG - 2025-11-04 04:20:20 --> 📤 OpenRouterService - Headers: ["Content-Type: application\/json","Authorization: Bearer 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","HTTP-Referer: http:\/\/localhost:8080\/","X-Title: Posyandu Chatbot"]
+DEBUG - 2025-11-04 04:20:20 --> 📦 OpenRouterService - Payload: {"model":"gpt-3.5-turbo","messages":[{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"halo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"haloo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"halo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"haloooo"},{"role":"assistant","content":"\u26a0\ufe0f API key atau header OpenRouter tidak valid. Pastikan environment disetel dengan benar."},{"role":"user","content":"hi"},{"role":"user","content":"hi"}]}
+DEBUG - 2025-11-04 04:20:23 --> 📥 Response Code: 401 | Response: {"error":{"message":"User not found.","code":401}}
+DEBUG - 2025-11-04 04:20:23 --> Chatbot::sendMessage - AI Response: ⚠️ API key atau header OpenRouter tidak valid. Pastikan environment disetel dengan benar.
+DEBUG - 2025-11-04 04:20:23 --> Chatbot::sendMessage - AI response saved
+DEBUG - 2025-11-04 04:21:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:21:49 --> Chatbot::sendMessage called
+DEBUG - 2025-11-04 04:21:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:21:49 --> Chatbot::sendMessage - User message: hii
+DEBUG - 2025-11-04 04:21:49 --> Chatbot::sendMessage - User message saved
+DEBUG - 2025-11-04 04:21:49 --> Chatbot::sendMessage - Retrieved 10 history messages
+DEBUG - 2025-11-04 04:21:49 --> Chatbot::sendMessage - Calling OpenRouterService
+DEBUG - 2025-11-04 04:21:49 --> 🧠 OpenRouterService::sendMessage dipanggil dengan pesan: hii
+DEBUG - 2025-11-04 04:21:49 --> 📤 OpenRouterService - Headers: ["Content-Type: application\/json","Authorization: Bearer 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","HTTP-Referer: http:\/\/localhost:8080\/","X-Title: Posyandu Chatbot"]
+DEBUG - 2025-11-04 04:21:49 --> 📦 OpenRouterService - Payload: {"model":"gpt-3.5-turbo","messages":[{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"haloo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"halo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"haloooo"},{"role":"assistant","content":"\u26a0\ufe0f API key atau header OpenRouter tidak valid. Pastikan environment disetel dengan benar."},{"role":"user","content":"hi"},{"role":"assistant","content":"\u26a0\ufe0f API key atau header OpenRouter tidak valid. Pastikan environment disetel dengan benar."},{"role":"user","content":"hii"},{"role":"user","content":"hii"}]}
+DEBUG - 2025-11-04 04:21:50 --> 📥 Response Code: 402 | Response: {"error":{"message":"Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits","code":402}}
+DEBUG - 2025-11-04 04:21:50 --> Chatbot::sendMessage - AI Response: AI tidak memberikan respons.
+DEBUG - 2025-11-04 04:21:50 --> Chatbot::sendMessage - AI response saved
+DEBUG - 2025-11-04 04:38:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:38:36 --> Chatbot::sendMessage called
+DEBUG - 2025-11-04 04:38:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:38:36 --> Chatbot::sendMessage - User message: haloo
+DEBUG - 2025-11-04 04:38:37 --> Chatbot::sendMessage - User message saved
+DEBUG - 2025-11-04 04:38:37 --> Chatbot::sendMessage - Retrieved 10 history messages
+DEBUG - 2025-11-04 04:38:37 --> Chatbot::sendMessage - Calling OpenRouterService
+DEBUG - 2025-11-04 04:38:37 --> 🧠 OpenRouterService::sendMessage dipanggil dengan pesan: haloo
+DEBUG - 2025-11-04 04:38:37 --> 📤 OpenRouterService - Headers: ["Content-Type: application\/json","Authorization: Bearer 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","HTTP-Referer: http:\/\/localhost:8080\/","X-Title: Posyandu Chatbot"]
+DEBUG - 2025-11-04 04:38:37 --> 📦 OpenRouterService - Payload: {"model":"gpt-3.5-turbo","messages":[{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"halo"},{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"haloooo"},{"role":"assistant","content":"\u26a0\ufe0f API key atau header OpenRouter tidak valid. Pastikan environment disetel dengan benar."},{"role":"user","content":"hi"},{"role":"assistant","content":"\u26a0\ufe0f API key atau header OpenRouter tidak valid. Pastikan environment disetel dengan benar."},{"role":"user","content":"hii"},{"role":"assistant","content":"AI tidak memberikan respons."},{"role":"user","content":"haloo"},{"role":"user","content":"haloo"}]}
+ERROR - 2025-11-04 04:38:48 --> ❌ CURL Error: Could not resolve host: openrouter.ai
+DEBUG - 2025-11-04 04:38:48 --> Chatbot::sendMessage - AI Response: Terjadi kesalahan jaringan. Silakan coba lagi.
+DEBUG - 2025-11-04 04:38:48 --> Chatbot::sendMessage - AI response saved
+DEBUG - 2025-11-04 04:39:45 --> Chatbot::sendMessage called
+DEBUG - 2025-11-04 04:39:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 04:39:45 --> Chatbot::sendMessage - User message: hloo
+DEBUG - 2025-11-04 04:39:45 --> Chatbot::sendMessage - User message saved
+DEBUG - 2025-11-04 04:39:45 --> Chatbot::sendMessage - Retrieved 10 history messages
+DEBUG - 2025-11-04 04:39:45 --> Chatbot::sendMessage - Calling OpenRouterService
+DEBUG - 2025-11-04 04:39:45 --> 🧠 OpenRouterService::sendMessage dipanggil dengan pesan: hloo
+DEBUG - 2025-11-04 04:39:45 --> 📤 OpenRouterService - Headers: ["Content-Type: application\/json","Authorization: Bearer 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","HTTP-Referer: http:\/\/localhost:8080\/","X-Title: Posyandu Chatbot"]
+DEBUG - 2025-11-04 04:39:45 --> 📦 OpenRouterService - Payload: {"model":"gpt-3.5-turbo","messages":[{"role":"assistant","content":"Maaf, terjadi kesalahan saat menghubungi AI. Silakan coba lagi."},{"role":"user","content":"haloooo"},{"role":"assistant","content":"\u26a0\ufe0f API key atau header OpenRouter tidak valid. Pastikan environment disetel dengan benar."},{"role":"user","content":"hi"},{"role":"assistant","content":"\u26a0\ufe0f API key atau header OpenRouter tidak valid. Pastikan environment disetel dengan benar."},{"role":"user","content":"hii"},{"role":"assistant","content":"AI tidak memberikan respons."},{"role":"user","content":"haloo"},{"role":"assistant","content":"Terjadi kesalahan jaringan. Silakan coba lagi."},{"role":"user","content":"hloo"},{"role":"user","content":"hloo"}]}
+DEBUG - 2025-11-04 04:39:49 --> 📥 Response Code: 402 | Response: {"error":{"message":"Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits","code":402}}
+DEBUG - 2025-11-04 04:39:49 --> Chatbot::sendMessage - AI Response: AI tidak memberikan respons.
+DEBUG - 2025-11-04 04:39:49 --> Chatbot::sendMessage - AI response saved
+ERROR - 2025-11-04 05:02:52 --> mysqli_sql_exception: Can't create table `posyandu`.`chat_history` (errno: 150 "Foreign key constraint is incorrectly formed") in C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `c...', 0)
+#1 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `c...')
+#2 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `c...')
+#3 C:\Users\User\Music\posyandu - Copy\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `c...')
+#4 C:\Users\User\Music\posyandu - Copy\app\Database\Migrations\2025-11-04-050232_CreateChatHistoryTable.php(45): CodeIgniter\Database\Forge->createTable('chat_history')
+#5 C:\Users\User\Music\posyandu - Copy\system\Database\MigrationRunner.php(876): App\Database\Migrations\CreateChatHistoryTable->up()
+#6 C:\Users\User\Music\posyandu - Copy\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 C:\Users\User\Music\posyandu - Copy\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\Users\User\Music\posyandu - Copy\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 C:\Users\User\Music\posyandu - Copy\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 C:\Users\User\Music\posyandu - Copy\system\Boot.php(360): CodeIgniter\CLI\Console->run()
+#11 C:\Users\User\Music\posyandu - Copy\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\Users\User\Music\posyandu - Copy\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-11-04 05:03:23 --> mysqli_sql_exception: Can't create table `posyandu`.`chat_history` (errno: 150 "Foreign key constraint is incorrectly formed") in C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `c...', 0)
+#1 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `c...')
+#2 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `c...')
+#3 C:\Users\User\Music\posyandu - Copy\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `c...')
+#4 C:\Users\User\Music\posyandu - Copy\app\Database\Migrations\2025-11-04-050232_CreateChatHistoryTable.php(45): CodeIgniter\Database\Forge->createTable('chat_history')
+#5 C:\Users\User\Music\posyandu - Copy\system\Database\MigrationRunner.php(876): App\Database\Migrations\CreateChatHistoryTable->up()
+#6 C:\Users\User\Music\posyandu - Copy\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 C:\Users\User\Music\posyandu - Copy\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\Users\User\Music\posyandu - Copy\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 C:\Users\User\Music\posyandu - Copy\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 C:\Users\User\Music\posyandu - Copy\system\Boot.php(360): CodeIgniter\CLI\Console->run()
+#11 C:\Users\User\Music\posyandu - Copy\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\Users\User\Music\posyandu - Copy\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+DEBUG - 2025-11-04 05:10:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 05:11:10 --> CSRF token verified.
+DEBUG - 2025-11-04 05:11:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 05:11:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 05:13:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 05:16:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-04 05:16:46 --> ErrorException: Undefined array key "message"
+[Method: POST, Route: chatbot/send_message]
+in APPPATH\Services\OpenRouterService.php on line 38.
+ 1 APPPATH\Services\OpenRouterService.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "message"', 'C:\\Users\\User\\Music\\posyandu - Copy\\app\\Services\\OpenRouterService.php', 38)
+ 2 APPPATH\Controllers\Chatbot.php(51): App\Services\OpenRouterService->sendMessage('halo panggil saya rose', [...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+DEBUG - 2025-11-04 05:20:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 05:25:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 05:42:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 06:24:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 06:25:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 07:23:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-04 08:21:13 --> ParseError: syntax error, unexpected token "/", expecting end of file
+[Method: CLI, Route: serve]
+in APPPATH\Config\Routes.php on line 154.
+ 1 SYSTEMPATH\CLI\Console.php(41): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 2 SYSTEMPATH\Boot.php(360): CodeIgniter\CLI\Console->run()
+ 3 SYSTEMPATH\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 4 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-11-04 08:22:31 --> ParseError: syntax error, unexpected token "/", expecting end of file
+[Method: CLI, Route: serve]
+in APPPATH\Config\Routes.php on line 158.
+ 1 SYSTEMPATH\CLI\Console.php(41): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 2 SYSTEMPATH\Boot.php(360): CodeIgniter\CLI\Console->run()
+ 3 SYSTEMPATH\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 4 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-11-04 09:30:32 --> ParseError: syntax error, unexpected character 0x00, expecting end of file
+[Method: CLI, Route: routes]
+in APPPATH\Config\Filters.php on line 109.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\User\\Music\\posyandu - Copy\\app\\Config\\Filters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Config\\Filters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Config\\Filters')
+ 4 SYSTEMPATH\Config\Factories.php(298): class_exists('Config\\Filters')
+ 5 SYSTEMPATH\Config\Factories.php(217): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 6 SYSTEMPATH\Config\Factories.php(160): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 7 SYSTEMPATH\Config\Factories.php(189): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 8 SYSTEMPATH\Common.php(210): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 9 SYSTEMPATH\Commands\Utilities\Routes\FilterCollector.php(172): config('Config\\Filters')
+10 SYSTEMPATH\Commands\Utilities\Routes\FilterCollector.php(74): CodeIgniter\Commands\Utilities\Routes\FilterCollector->createFilters(Object(CodeIgniter\HTTP\IncomingRequest))
+11 SYSTEMPATH\Commands\Utilities\Routes.php(113): CodeIgniter\Commands\Utilities\Routes\FilterCollector->get('GET', '/')
+12 SYSTEMPATH\CLI\Commands.php(74): CodeIgniter\Commands\Utilities\Routes->run([])
+13 SYSTEMPATH\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('routes', [])
+14 SYSTEMPATH\Boot.php(360): CodeIgniter\CLI\Console->run()
+15 SYSTEMPATH\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+16 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-11-04 09:30:52 --> ParseError: syntax error, unexpected character 0x00, expecting end of file
+[Method: GET, Route: /]
+in APPPATH\Config\Filters.php on line 109.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\User\\Music\\posyandu - Copy\\app\\Config\\Filters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Config\\Filters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Config\\Filters')
+ 4 SYSTEMPATH\Config\Factories.php(298): class_exists('Config\\Filters')
+ 5 SYSTEMPATH\Config\Factories.php(217): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 6 SYSTEMPATH\Config\Factories.php(160): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 7 SYSTEMPATH\Config\Factories.php(189): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 8 SYSTEMPATH\Common.php(210): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 9 SYSTEMPATH\Config\Services.php(295): config('Config\\Filters')
+10 SYSTEMPATH\Config\BaseService.php(312): CodeIgniter\Config\Services::filters(null, false)
+11 SYSTEMPATH\Config\BaseService.php(251): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+12 SYSTEMPATH\Config\Services.php(292): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+13 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::filters()
+14 SYSTEMPATH\CodeIgniter.php(345): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+15 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+17 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+18 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+CRITICAL - 2025-11-04 09:32:07 --> ParseError: syntax error, unexpected character 0x00, expecting end of file
+[Method: GET, Route: /]
+in APPPATH\Config\Filters.php on line 109.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\User\\Music\\posyandu - Copy\\app\\Config\\Filters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Config\\Filters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Config\\Filters')
+ 4 SYSTEMPATH\Config\Factories.php(298): class_exists('Config\\Filters')
+ 5 SYSTEMPATH\Config\Factories.php(217): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 6 SYSTEMPATH\Config\Factories.php(160): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 7 SYSTEMPATH\Config\Factories.php(189): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 8 SYSTEMPATH\Common.php(210): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 9 SYSTEMPATH\Config\Services.php(295): config('Config\\Filters')
+10 SYSTEMPATH\Config\BaseService.php(312): CodeIgniter\Config\Services::filters(null, false)
+11 SYSTEMPATH\Config\BaseService.php(251): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+12 SYSTEMPATH\Config\Services.php(292): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+13 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::filters()
+14 SYSTEMPATH\CodeIgniter.php(345): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+15 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+17 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+18 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+DEBUG - 2025-11-04 09:36:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 09:36:53 --> CSRF token verified.
+DEBUG - 2025-11-04 09:36:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 09:36:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 09:36:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 09:36:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-04 09:37:04 --> Error: Cannot use object of type stdClass as array
+[Method: POST, Route: chatbot/send_message]
+in APPPATH\Controllers\Chatbot.php on line 42.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+DEBUG - 2025-11-04 11:57:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 11:57:19 --> CSRF token verified.
+DEBUG - 2025-11-04 11:57:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 11:57:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 11:57:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 11:57:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:00:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:00:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-04 12:00:31 --> Error: Cannot use object of type stdClass as array
+[Method: POST, Route: chatbot/send_message]
+in APPPATH\Controllers\Chatbot.php on line 42.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+DEBUG - 2025-11-04 12:01:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:01:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-04 12:01:38 --> Error: Cannot use object of type stdClass as array
+[Method: POST, Route: chatbot/send_message]
+in APPPATH\Controllers\Chatbot.php on line 42.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+DEBUG - 2025-11-04 12:03:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:03:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-04 12:03:11 --> Error: Cannot use object of type stdClass as array
+[Method: POST, Route: chatbot/send_message]
+in APPPATH\Controllers\Chatbot.php on line 42.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+DEBUG - 2025-11-04 12:10:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:10:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-04 12:10:42 --> Error: Cannot use object of type stdClass as array
+[Method: POST, Route: chatbot/send_message]
+in APPPATH\Controllers\Chatbot.php on line 42.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+DEBUG - 2025-11-04 12:12:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:12:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:13:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 12:13:03 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') VALUES (11, 'user', 'halo', '2025-11-04 12:13:03', '2025-11-04 12:13:03')' at line 1 in C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\posyandu - Copy\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ch...', 0)
+#1 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ch...')
+#2 C:\Users\User\Music\posyandu - Copy\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ch...')
+#3 C:\Users\User\Music\posyandu - Copy\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ch...', Array, false)
+#4 C:\Users\User\Music\posyandu - Copy\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\User\Music\posyandu - Copy\system\BaseModel.php(843): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\User\Music\posyandu - Copy\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\User\Music\posyandu - Copy\app\Models\ChatHistoryModel.php(27): CodeIgniter\Model->insert(Array)
+#8 C:\Users\User\Music\posyandu - Copy\app\Controllers\Chatbot.php(46): App\Models\ChatHistoryModel->saveMessage(11, 'user', 'halo')
+#9 C:\Users\User\Music\posyandu - Copy\system\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+#10 C:\Users\User\Music\posyandu - Copy\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#11 C:\Users\User\Music\posyandu - Copy\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\Users\User\Music\posyandu - Copy\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 C:\Users\User\Music\posyandu - Copy\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 C:\Users\User\Music\posyandu - Copy\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 C:\Users\User\Music\posyandu - Copy\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#16 {main}
+CRITICAL - 2025-11-04 12:13:03 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') VALUES (11, 'user', 'halo', '2025-11-04 12:13:03', '2025-11-04 12:13:03')' at line 1
+[Method: POST, Route: chatbot/send_message]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (:user_id:, :role:, :message:, :created_at:, ::)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Models\ChatHistoryModel.php(27): CodeIgniter\Model->insert([...])
+ 6 APPPATH\Controllers\Chatbot.php(46): App\Models\ChatHistoryModel->saveMessage(11, 'user', 'halo')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+CRITICAL - 2025-11-04 12:13:03 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') VALUES (11, 'user', 'halo', '2025-11-04 12:13:03', '2025-11-04 12:13:03')' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (11, \'user\', \'halo\', \'2025-11-04 12:13:03\', \'2025-11-04 12:13:03\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (11, \'user\', \'halo\', \'2025-11-04 12:13:03\', \'2025-11-04 12:13:03\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (:user_id:, :role:, :message:, :created_at:, ::)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Models\ChatHistoryModel.php(27): CodeIgniter\Model->insert([...])
+ 8 APPPATH\Controllers\Chatbot.php(46): App\Models\ChatHistoryModel->saveMessage(11, 'user', 'halo')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+CRITICAL - 2025-11-04 12:13:03 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') VALUES (11, 'user', 'halo', '2025-11-04 12:13:03', '2025-11-04 12:13:03')' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (11, \'user\', \'halo\', \'2025-11-04 12:13:03\', \'2025-11-04 12:13:03\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (11, \'user\', \'halo\', \'2025-11-04 12:13:03\', \'2025-11-04 12:13:03\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (11, \'user\', \'halo\', \'2025-11-04 12:13:03\', \'2025-11-04 12:13:03\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `chat_history` (`user_id`, `role`, `message`, `created_at`, ) VALUES (:user_id:, :role:, :message:, :created_at:, ::)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Models\ChatHistoryModel.php(27): CodeIgniter\Model->insert([...])
+ 9 APPPATH\Controllers\Chatbot.php(46): App\Models\ChatHistoryModel->saveMessage(11, 'user', 'halo')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+DEBUG - 2025-11-04 12:14:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:14:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:14:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-04 12:14:52 --> ErrorException: Undefined array key "message"
+[Method: POST, Route: chatbot/send_message]
+in APPPATH\Services\OpenRouterService.php on line 48.
+ 1 APPPATH\Services\OpenRouterService.php(48): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "message"', 'C:\\Users\\User\\Music\\posyandu - Copy\\app\\Services\\OpenRouterService.php', 48)
+ 2 APPPATH\Controllers\Chatbot.php(65): App\Services\OpenRouterService->sendMessage('helo', [...], '')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Chatbot->sendMessage()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu - Copy\\public\\index.php')
+DEBUG - 2025-11-04 12:18:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:18:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:18:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 12:18:22 --> OpenRouter API 402: Insufficient credits
+DEBUG - 2025-11-04 12:21:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:21:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:21:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 12:21:15 --> OpenRouter API error 400: {"error":{"message":"llama/3.2/3b/instruct is not a valid model ID","code":400},"user_id":"user_34gSeMzAZHMJd4Zz3vCHDhFNoqq"}
+DEBUG - 2025-11-04 12:24:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:24:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:24:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 12:24:48 --> OpenRouter API 402: Insufficient credits
+DEBUG - 2025-11-04 12:24:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:24:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:25:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:25:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 12:25:18 --> OpenRouter API error 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"meta-llama/llama-3.2-3b-instruct:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations","provider_name":"Venice"}},"user_id":"user_34gSeMzAZHMJd4Zz3vCHDhFNoqq"}
+DEBUG - 2025-11-04 12:28:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:28:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:28:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 12:28:12 --> OpenRouter API 402: Insufficient credits
+DEBUG - 2025-11-04 12:29:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:29:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 12:29:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 12:29:46 --> OpenRouter API 402: Insufficient credits
+DEBUG - 2025-11-04 12:30:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

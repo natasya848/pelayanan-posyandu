@@ -1,0 +1,521 @@
+CRITICAL - 2025-09-20 06:07:40 --> ErrorException: Undefined property: App\Controllers\Profil_balita::$db
+[Method: GET, Route: profil_balita/tambah/]
+in APPPATH\Controllers\Profil_balita.php on line 34.
+ 1 APPPATH\Controllers\Profil_balita.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Profil_balita::$db', 'C:\\Users\\User\\Music\\posyandu\\app\\Controllers\\Profil_balita.php', 34)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_balita->tambah()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_balita))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+ERROR - 2025-09-20 06:09:08 --> mysqli_sql_exception: Column 'created_by' cannot be null in C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `us...', 0)
+#1 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `us...')
+#2 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `us...')
+#3 C:\Users\User\Music\posyandu\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `us...', Array, false)
+#4 C:\Users\User\Music\posyandu\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\User\Music\posyandu\system\BaseModel.php(843): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\User\Music\posyandu\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, false)
+#7 C:\Users\User\Music\posyandu\system\BaseModel.php(754): CodeIgniter\Model->insert(Array, false)
+#8 C:\Users\User\Music\posyandu\app\Controllers\User.php(96): CodeIgniter\BaseModel->save(Array)
+#9 C:\Users\User\Music\posyandu\system\CodeIgniter.php(933): App\Controllers\User->simpan()
+#10 C:\Users\User\Music\posyandu\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#11 C:\Users\User\Music\posyandu\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\Users\User\Music\posyandu\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 C:\Users\User\Music\posyandu\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 C:\Users\User\Music\posyandu\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 C:\Users\User\Music\posyandu\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#16 {main}
+CRITICAL - 2025-09-20 06:09:08 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'created_by' cannot be null
+[Method: POST, Route: user/simpan]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`nama`, `email`, `password`, `role`, `no_hp`, `alamat`, `created_by`, `created_at`) VALUES (:nama:, :email:, :password:, :role:, :no_hp:, :alamat:, :created_by:, :created_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], false)
+ 5 SYSTEMPATH\BaseModel.php(754): CodeIgniter\Model->insert([...], false)
+ 6 APPPATH\Controllers\User.php(96): CodeIgniter\BaseModel->save([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->simpan()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 06:09:08 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'created_by' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `users` (`nama`, `email`, `password`, `role`, `no_hp`, `alamat`, `created_by`, `created_at`) VALUES (\'Rose\', \'rose@gmail.com\', \'c4ca4238a0b923820dcc509a6f75849b\', \'Masyarakat\', \'089357297372\', \'Sydney park\', NULL, \'2025-09-20 06:09:08\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `users` (`nama`, `email`, `password`, `role`, `no_hp`, `alamat`, `created_by`, `created_at`) VALUES (\'Rose\', \'rose@gmail.com\', \'c4ca4238a0b923820dcc509a6f75849b\', \'Masyarakat\', \'089357297372\', \'Sydney park\', NULL, \'2025-09-20 06:09:08\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`nama`, `email`, `password`, `role`, `no_hp`, `alamat`, `created_by`, `created_at`) VALUES (:nama:, :email:, :password:, :role:, :no_hp:, :alamat:, :created_by:, :created_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], false)
+ 7 SYSTEMPATH\BaseModel.php(754): CodeIgniter\Model->insert([...], false)
+ 8 APPPATH\Controllers\User.php(96): CodeIgniter\BaseModel->save([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->simpan()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 06:09:08 --> [Caused by] mysqli_sql_exception: Column 'created_by' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `users` (`nama`, `email`, `password`, `role`, `no_hp`, `alamat`, `created_by`, `created_at`) VALUES (\'Rose\', \'rose@gmail.com\', \'c4ca4238a0b923820dcc509a6f75849b\', \'Masyarakat\', \'089357297372\', \'Sydney park\', NULL, \'2025-09-20 06:09:08\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `users` (`nama`, `email`, `password`, `role`, `no_hp`, `alamat`, `created_by`, `created_at`) VALUES (\'Rose\', \'rose@gmail.com\', \'c4ca4238a0b923820dcc509a6f75849b\', \'Masyarakat\', \'089357297372\', \'Sydney park\', NULL, \'2025-09-20 06:09:08\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `users` (`nama`, `email`, `password`, `role`, `no_hp`, `alamat`, `created_by`, `created_at`) VALUES (\'Rose\', \'rose@gmail.com\', \'c4ca4238a0b923820dcc509a6f75849b\', \'Masyarakat\', \'089357297372\', \'Sydney park\', NULL, \'2025-09-20 06:09:08\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`nama`, `email`, `password`, `role`, `no_hp`, `alamat`, `created_by`, `created_at`) VALUES (:nama:, :email:, :password:, :role:, :no_hp:, :alamat:, :created_by:, :created_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], false)
+ 8 SYSTEMPATH\BaseModel.php(754): CodeIgniter\Model->insert([...], false)
+ 9 APPPATH\Controllers\User.php(96): CodeIgniter\BaseModel->save([...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->simpan()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 06:13:03 --> CodeIgniter\Database\Exceptions\DataException: There is no data to insert.
+[Method: POST, Route: profil_balita/simpan]
+in SYSTEMPATH\BaseModel.php on line 829.
+ 1 SYSTEMPATH\BaseModel.php(829): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('insert')
+ 2 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([], true)
+ 3 APPPATH\Controllers\Profil_balita.php(63): CodeIgniter\Model->insert([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_balita->simpan()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_balita))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+ERROR - 2025-09-20 06:15:47 --> mysqli_sql_exception: Column 'nama_balita' cannot be null in C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pr...', 0)
+#1 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pr...')
+#2 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pr...')
+#3 C:\Users\User\Music\posyandu\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pr...', Array, false)
+#4 C:\Users\User\Music\posyandu\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\User\Music\posyandu\system\BaseModel.php(843): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\User\Music\posyandu\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\User\Music\posyandu\app\Controllers\Profil_balita.php(60): CodeIgniter\Model->insert(Array)
+#8 C:\Users\User\Music\posyandu\system\CodeIgniter.php(933): App\Controllers\Profil_balita->simpan()
+#9 C:\Users\User\Music\posyandu\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_balita))
+#10 C:\Users\User\Music\posyandu\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\User\Music\posyandu\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\User\Music\posyandu\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\User\Music\posyandu\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\User\Music\posyandu\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#15 {main}
+CRITICAL - 2025-09-20 06:15:47 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'nama_balita' cannot be null
+[Method: POST, Route: profil_balita/simpan]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `profil_balita` (`nama_balita`, `tgl_lahir`, `jenis_kelamin`, `created_at`) VALUES (:nama_balita:, :tgl_lahir:, :jenis_kelamin:, :created_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\Profil_balita.php(60): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_balita->simpan()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_balita))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 06:15:47 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'nama_balita' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `profil_balita` (`nama_balita`, `tgl_lahir`, `jenis_kelamin`, `created_at`) VALUES (NULL, \'2025-09-19\', \'P\', \'2025-09-20 06:15:47\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `profil_balita` (`nama_balita`, `tgl_lahir`, `jenis_kelamin`, `created_at`) VALUES (NULL, \'2025-09-19\', \'P\', \'2025-09-20 06:15:47\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `profil_balita` (`nama_balita`, `tgl_lahir`, `jenis_kelamin`, `created_at`) VALUES (:nama_balita:, :tgl_lahir:, :jenis_kelamin:, :created_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\Profil_balita.php(60): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_balita->simpan()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_balita))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 06:15:47 --> [Caused by] mysqli_sql_exception: Column 'nama_balita' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `profil_balita` (`nama_balita`, `tgl_lahir`, `jenis_kelamin`, `created_at`) VALUES (NULL, \'2025-09-19\', \'P\', \'2025-09-20 06:15:47\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `profil_balita` (`nama_balita`, `tgl_lahir`, `jenis_kelamin`, `created_at`) VALUES (NULL, \'2025-09-19\', \'P\', \'2025-09-20 06:15:47\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `profil_balita` (`nama_balita`, `tgl_lahir`, `jenis_kelamin`, `created_at`) VALUES (NULL, \'2025-09-19\', \'P\', \'2025-09-20 06:15:47\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `profil_balita` (`nama_balita`, `tgl_lahir`, `jenis_kelamin`, `created_at`) VALUES (:nama_balita:, :tgl_lahir:, :jenis_kelamin:, :created_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Profil_balita.php(60): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_balita->simpan()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_balita))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+ERROR - 2025-09-20 06:36:51 --> mysqli_sql_exception: Table 'posyandu.user' doesn't exist in C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\User\Music\posyandu\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\User\Music\posyandu\app\Controllers\User.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\User\Music\posyandu\system\CodeIgniter.php(933): App\Controllers\User->edit_user('3')
+#6 C:\Users\User\Music\posyandu\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#7 C:\Users\User\Music\posyandu\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Users\User\Music\posyandu\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\Users\User\Music\posyandu\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\Users\User\Music\posyandu\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\Users\User\Music\posyandu\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#12 {main}
+CRITICAL - 2025-09-20 06:36:51 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'posyandu.user' doesn't exist
+[Method: GET, Route: user/edit/3]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `user`
+WHERE `id_user` = :id_user:', [...], false)
+ 2 APPPATH\Controllers\User.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->edit_user('3')
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 06:36:51 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'posyandu.user' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `user`
+WHERE `id_user` = \'3\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `user`
+WHERE `id_user` = \'3\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `user`
+WHERE `id_user` = :id_user:', [...], false)
+ 4 APPPATH\Controllers\User.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->edit_user('3')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 06:36:51 --> [Caused by] mysqli_sql_exception: Table 'posyandu.user' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `user`
+WHERE `id_user` = \'3\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `user`
+WHERE `id_user` = \'3\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `user`
+WHERE `id_user` = \'3\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `user`
+WHERE `id_user` = :id_user:', [...], false)
+ 5 APPPATH\Controllers\User.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->edit_user('3')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 06:37:32 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Profil Balita/edit_Profil Balita.php"
+[Method: GET, Route: profil_balita/edit/2]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Profil Balita/edit_Profil Balita.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Profil Balita/edit_Profil Balita', [], true)
+ 3 APPPATH\Controllers\Profil_balita.php(77): view('Profil Balita/edit_Profil Balita', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_balita->edit('2')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_balita))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 06:43:44 --> ErrorException: Undefined variable $profilb
+[Method: GET, Route: profil_balita/edit/2]
+in APPPATH\Views\profil_balita\edit.php on line 34.
+ 1 APPPATH\Views\profil_balita\edit.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $profilb', 'C:\\Users\\User\\Music\\posyandu\\app\\Views\\profil_balita\\edit.php', 34)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\posyandu\\app\\Views\\profil_balita\\edit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('profil_balita/edit', [], true)
+ 5 APPPATH\Controllers\Profil_balita.php(77): view('profil_balita/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_balita->edit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_balita))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 06:44:44 --> ErrorException: Undefined property: App\Controllers\Profil_balita::$db
+[Method: GET, Route: profil_balita/edit/2]
+in APPPATH\Controllers\Profil_balita.php on line 71.
+ 1 APPPATH\Controllers\Profil_balita.php(71): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Profil_balita::$db', 'C:\\Users\\User\\Music\\posyandu\\app\\Controllers\\Profil_balita.php', 71)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_balita->edit('2')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_balita))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 06:45:13 --> ErrorException: Undefined property: App\Controllers\Profil_balita::$db
+[Method: GET, Route: profil_balita/edit/2]
+in APPPATH\Controllers\Profil_balita.php on line 71.
+ 1 APPPATH\Controllers\Profil_balita.php(71): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Profil_balita::$db', 'C:\\Users\\User\\Music\\posyandu\\app\\Controllers\\Profil_balita.php', 71)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_balita->edit('2')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_balita))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 06:45:43 --> ErrorException: Attempt to read property "id_balita" on array
+[Method: GET, Route: profil_balita/edit/2]
+in APPPATH\Views\profil_balita\edit.php on line 34.
+ 1 APPPATH\Views\profil_balita\edit.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id_balita" on array', 'C:\\Users\\User\\Music\\posyandu\\app\\Views\\profil_balita\\edit.php', 34)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\posyandu\\app\\Views\\profil_balita\\edit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('profil_balita/edit', [], true)
+ 5 APPPATH\Controllers\Profil_balita.php(82): view('profil_balita/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_balita->edit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_balita))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 06:47:28 --> ErrorException: Undefined property: stdClass::$tanggal_lahir
+[Method: GET, Route: profil_balita/edit/2]
+in APPPATH\Views\profil_balita\edit.php on line 67.
+ 1 APPPATH\Views\profil_balita\edit.php(67): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$tanggal_lahir', 'C:\\Users\\User\\Music\\posyandu\\app\\Views\\profil_balita\\edit.php', 67)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\posyandu\\app\\Views\\profil_balita\\edit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('profil_balita/edit', [], true)
+ 5 APPPATH\Controllers\Profil_balita.php(82): view('profil_balita/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_balita->edit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_balita))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 06:58:23 --> ErrorException: Undefined variable $user
+[Method: GET, Route: profil_balita/detail/2]
+in APPPATH\Views\profil_balita\detail.php on line 23.
+ 1 APPPATH\Views\profil_balita\detail.php(23): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $user', 'C:\\Users\\User\\Music\\posyandu\\app\\Views\\profil_balita\\detail.php', 23)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\posyandu\\app\\Views\\profil_balita\\detail.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('profil_balita/detail', [], true)
+ 5 APPPATH\Controllers\Profil_balita.php(120): view('profil_balita/detail', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_balita->detail('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_balita))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 06:59:38 --> ErrorException: Undefined variable $user
+[Method: GET, Route: profil_balita/detail/2]
+in APPPATH\Controllers\Profil_balita.php on line 113.
+ 1 APPPATH\Controllers\Profil_balita.php(113): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $user', 'C:\\Users\\User\\Music\\posyandu\\app\\Controllers\\Profil_balita.php', 113)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_balita->detail('2')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_balita))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 07:00:00 --> ErrorException: Attempt to read property "created_by" on array
+[Method: GET, Route: profil_balita/detail/2]
+in APPPATH\Controllers\Profil_balita.php on line 112.
+ 1 APPPATH\Controllers\Profil_balita.php(112): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "created_by" on array', 'C:\\Users\\User\\Music\\posyandu\\app\\Controllers\\Profil_balita.php', 112)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_balita->detail('2')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_balita))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+ERROR - 2025-09-20 07:14:41 --> mysqli_sql_exception: Table 'posyandu.profil_ibuhamil' doesn't exist in C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `profil_...', 0)
+#1 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `profil_...')
+#2 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `profil_...')
+#3 C:\Users\User\Music\posyandu\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `profil_...', Array, false)
+#4 C:\Users\User\Music\posyandu\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\User\Music\posyandu\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\User\Music\posyandu\app\Models\M_Profil_ibuhamil.php(32): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\User\Music\posyandu\app\Controllers\Profil_ibuhamil.php(20): App\Models\M_Profil_ibuhamil->getWithUser()
+#8 C:\Users\User\Music\posyandu\system\CodeIgniter.php(933): App\Controllers\Profil_ibuhamil->index()
+#9 C:\Users\User\Music\posyandu\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_ibuhamil))
+#10 C:\Users\User\Music\posyandu\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\User\Music\posyandu\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\User\Music\posyandu\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\User\Music\posyandu\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\User\Music\posyandu\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#15 {main}
+CRITICAL - 2025-09-20 07:14:41 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'posyandu.profil_ibuhamil' doesn't exist
+[Method: GET, Route: profil_ibuhamil]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `profil_ibuhamil`.*, `users`.`alamat`, `users`.`no_hp`
+FROM `profil_ibuhamil`
+LEFT JOIN `users` ON `users`.`id_user` = `profil_ibuhamil`.`id_user`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\M_Profil_ibuhamil.php(32): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Profil_ibuhamil.php(20): App\Models\M_Profil_ibuhamil->getWithUser()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_ibuhamil->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_ibuhamil))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 07:14:41 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'posyandu.profil_ibuhamil' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `profil_ibuhamil`.*, `users`.`alamat`, `users`.`no_hp`
+FROM `profil_ibuhamil`
+LEFT JOIN `users` ON `users`.`id_user` = `profil_ibuhamil`.`id_user`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `profil_ibuhamil`.*, `users`.`alamat`, `users`.`no_hp`
+FROM `profil_ibuhamil`
+LEFT JOIN `users` ON `users`.`id_user` = `profil_ibuhamil`.`id_user`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `profil_ibuhamil`.*, `users`.`alamat`, `users`.`no_hp`
+FROM `profil_ibuhamil`
+LEFT JOIN `users` ON `users`.`id_user` = `profil_ibuhamil`.`id_user`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\M_Profil_ibuhamil.php(32): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Profil_ibuhamil.php(20): App\Models\M_Profil_ibuhamil->getWithUser()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_ibuhamil->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_ibuhamil))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 07:14:41 --> [Caused by] mysqli_sql_exception: Table 'posyandu.profil_ibuhamil' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `profil_ibuhamil`.*, `users`.`alamat`, `users`.`no_hp`
+FROM `profil_ibuhamil`
+LEFT JOIN `users` ON `users`.`id_user` = `profil_ibuhamil`.`id_user`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `profil_ibuhamil`.*, `users`.`alamat`, `users`.`no_hp`
+FROM `profil_ibuhamil`
+LEFT JOIN `users` ON `users`.`id_user` = `profil_ibuhamil`.`id_user`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `profil_ibuhamil`.*, `users`.`alamat`, `users`.`no_hp`
+FROM `profil_ibuhamil`
+LEFT JOIN `users` ON `users`.`id_user` = `profil_ibuhamil`.`id_user`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `profil_ibuhamil`.*, `users`.`alamat`, `users`.`no_hp`
+FROM `profil_ibuhamil`
+LEFT JOIN `users` ON `users`.`id_user` = `profil_ibuhamil`.`id_user`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\M_Profil_ibuhamil.php(32): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Profil_ibuhamil.php(20): App\Models\M_Profil_ibuhamil->getWithUser()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_ibuhamil->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_ibuhamil))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+ERROR - 2025-09-20 07:40:45 --> mysqli_sql_exception: Column 'nama_ibu' cannot be null in C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pr...', 0)
+#1 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pr...')
+#2 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pr...')
+#3 C:\Users\User\Music\posyandu\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pr...', Array, false)
+#4 C:\Users\User\Music\posyandu\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\User\Music\posyandu\system\BaseModel.php(843): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\User\Music\posyandu\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\User\Music\posyandu\app\Controllers\Profil_ibuhamil.php(63): CodeIgniter\Model->insert(Array)
+#8 C:\Users\User\Music\posyandu\system\CodeIgniter.php(933): App\Controllers\Profil_ibuhamil->simpan()
+#9 C:\Users\User\Music\posyandu\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_ibuhamil))
+#10 C:\Users\User\Music\posyandu\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\User\Music\posyandu\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\User\Music\posyandu\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\User\Music\posyandu\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\User\Music\posyandu\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#15 {main}
+CRITICAL - 2025-09-20 07:40:45 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'nama_ibu' cannot be null
+[Method: POST, Route: profil_ibuhamil/simpan]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `profil_ibu_hamil` (`nama_ibu`, `usia_kehamilan`, `tgl_perkiraan_lahir`, `id_user`, `created_at`) VALUES (:nama_ibu:, :usia_kehamilan:, :tgl_perkiraan_lahir:, :id_user:, :created_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\Profil_ibuhamil.php(63): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_ibuhamil->simpan()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_ibuhamil))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 07:40:45 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'nama_ibu' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `profil_ibu_hamil` (`nama_ibu`, `usia_kehamilan`, `tgl_perkiraan_lahir`, `id_user`, `created_at`) VALUES (NULL, \'24\', \'\', \'4\', \'2025-09-20 07:40:45\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `profil_ibu_hamil` (`nama_ibu`, `usia_kehamilan`, `tgl_perkiraan_lahir`, `id_user`, `created_at`) VALUES (NULL, \'24\', \'\', \'4\', \'2025-09-20 07:40:45\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `profil_ibu_hamil` (`nama_ibu`, `usia_kehamilan`, `tgl_perkiraan_lahir`, `id_user`, `created_at`) VALUES (:nama_ibu:, :usia_kehamilan:, :tgl_perkiraan_lahir:, :id_user:, :created_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\Profil_ibuhamil.php(63): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_ibuhamil->simpan()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_ibuhamil))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 07:40:45 --> [Caused by] mysqli_sql_exception: Column 'nama_ibu' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `profil_ibu_hamil` (`nama_ibu`, `usia_kehamilan`, `tgl_perkiraan_lahir`, `id_user`, `created_at`) VALUES (NULL, \'24\', \'\', \'4\', \'2025-09-20 07:40:45\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `profil_ibu_hamil` (`nama_ibu`, `usia_kehamilan`, `tgl_perkiraan_lahir`, `id_user`, `created_at`) VALUES (NULL, \'24\', \'\', \'4\', \'2025-09-20 07:40:45\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `profil_ibu_hamil` (`nama_ibu`, `usia_kehamilan`, `tgl_perkiraan_lahir`, `id_user`, `created_at`) VALUES (NULL, \'24\', \'\', \'4\', \'2025-09-20 07:40:45\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `profil_ibu_hamil` (`nama_ibu`, `usia_kehamilan`, `tgl_perkiraan_lahir`, `id_user`, `created_at`) VALUES (:nama_ibu:, :usia_kehamilan:, :tgl_perkiraan_lahir:, :id_user:, :created_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Profil_ibuhamil.php(63): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_ibuhamil->simpan()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_ibuhamil))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 07:45:49 --> ErrorException: Undefined array key "nama_ibu"
+[Method: GET, Route: profil_ibuhamil]
+in APPPATH\Views\profil_ibuhamil\table.php on line 61.
+ 1 APPPATH\Views\profil_ibuhamil\table.php(61): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_ibu"', 'C:\\Users\\User\\Music\\posyandu\\app\\Views\\profil_ibuhamil\\table.php', 61)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\posyandu\\app\\Views\\profil_ibuhamil\\table.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('profil_ibuhamil/table', [], true)
+ 5 APPPATH\Controllers\Profil_ibuhamil.php(25): view('profil_ibuhamil/table', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_ibuhamil->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_ibuhamil))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-20 08:01:39 --> ErrorException: Attempt to read property "id_user" on array
+[Method: GET, Route: profil_ibuhamil/edit/1]
+in APPPATH\Controllers\Profil_ibuhamil.php on line 86.
+ 1 APPPATH\Controllers\Profil_ibuhamil.php(86): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id_user" on array', 'C:\\Users\\User\\Music\\posyandu\\app\\Controllers\\Profil_ibuhamil.php', 86)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil_ibuhamil->edit('1')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil_ibuhamil))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')

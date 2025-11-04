@@ -1,0 +1,41 @@
+CRITICAL - 2025-09-30 07:27:01 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\M_layanan::getLayananById
+[Method: GET, Route: layanan/detail/13]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\Layanan.php(126): CodeIgniter\Model->__call('getLayananById', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Layanan->detail('13')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-30 07:27:26 --> ErrorException: Attempt to read property "nama_layanan" on array
+[Method: GET, Route: layanan/detail/13]
+in APPPATH\Views\layanan\detail.php on line 23.
+ 1 APPPATH\Views\layanan\detail.php(23): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "nama_layanan" on array', 'C:\\Users\\User\\Music\\posyandu\\app\\Views\\layanan\\detail.php', 23)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\posyandu\\app\\Views\\layanan\\detail.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('layanan/detail', [], true)
+ 5 APPPATH\Controllers\Layanan.php(153): view('layanan/detail', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Layanan->detail('13')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-30 07:29:11 --> ErrorException: Undefined property: App\Controllers\Layanan::$M_layanan
+[Method: GET, Route: layanan/detail/13]
+in APPPATH\Controllers\Layanan.php on line 126.
+ 1 APPPATH\Controllers\Layanan.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Layanan::$M_layanan', 'C:\\Users\\User\\Music\\posyandu\\app\\Controllers\\Layanan.php', 126)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Layanan->detail('13')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-30 08:47:27 --> ErrorException: Type of Config\Filters::$globals must be array (as in class CodeIgniter\Config\Filters)
+[Method: GET, Route: booking]
+in APPPATH\Config\Filters.php on line 16.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()

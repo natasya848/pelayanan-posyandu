@@ -1,0 +1,326 @@
+CRITICAL - 2025-09-29 06:20:34 --> ErrorException: Undefined array key "usia_kehamilan"
+[Method: POST, Route: layanan_ibuhamil/simpan]
+in APPPATH\Controllers\Layanan_ibuhamil.php on line 98.
+ 1 APPPATH\Controllers\Layanan_ibuhamil.php(98): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "usia_kehamilan"', 'C:\\Users\\User\\Music\\posyandu\\app\\Controllers\\Layanan_ibuhamil.php', 98)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Layanan_ibuhamil->simpan()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan_ibuhamil))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-29 06:59:37 --> ErrorException: Undefined property: stdClass::$nama_ibuhamil
+[Method: GET, Route: layanan_ibuhamil]
+in APPPATH\Views\layanan_ibuhamil\table.php on line 57.
+ 1 APPPATH\Views\layanan_ibuhamil\table.php(57): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_ibuhamil', 'C:\\Users\\User\\Music\\posyandu\\app\\Views\\layanan_ibuhamil\\table.php', 57)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\posyandu\\app\\Views\\layanan_ibuhamil\\table.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('layanan_ibuhamil/table', [], true)
+ 5 APPPATH\Controllers\Layanan_ibuhamil.php(40): view('layanan_ibuhamil/table', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Layanan_ibuhamil->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan_ibuhamil))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+ERROR - 2025-09-29 07:01:36 --> mysqli_sql_exception: Unknown column 'pb.nama_ibuhamil' in 'field list' in C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `lb`.*, ...', 0)
+#1 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lb`.*, ...')
+#2 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lb`.*, ...')
+#3 C:\Users\User\Music\posyandu\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lb`.*, ...', Array, false)
+#4 C:\Users\User\Music\posyandu\app\Controllers\Layanan_ibuhamil.php(144): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\User\Music\posyandu\system\CodeIgniter.php(933): App\Controllers\Layanan_ibuhamil->detail('2')
+#6 C:\Users\User\Music\posyandu\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan_ibuhamil))
+#7 C:\Users\User\Music\posyandu\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Users\User\Music\posyandu\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\Users\User\Music\posyandu\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\Users\User\Music\posyandu\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\Users\User\Music\posyandu\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#12 {main}
+CRITICAL - 2025-09-29 07:01:36 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'pb.nama_ibuhamil' in 'field list'
+[Method: GET, Route: layanan_ibuhamil/detail/2]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lb`.*, `bl`.`tgl_booking`, `bl`.`status`, `l`.`nama_layanan`, `u`.`nama` as `nama_user`, `pb`.`nama_ibuhamil`
+FROM `layanan_ibu_hamil` `lb`
+JOIN `booking_layanan` `bl` ON `bl`.`id_booking` = `lb`.`id_booking`
+JOIN `layanan` `l` ON `l`.`id_layanan` = `bl`.`id_layanan`
+JOIN `users` `u` ON `u`.`id_user` = `bl`.`id_user`
+JOIN `profil_ibu_hamil` `pb` ON `pb`.`id_ibu` = `bl`.`id_profil`
+WHERE `bl`.`id_profil` = :bl.id_profil:
+ORDER BY `bl`.`tgl_booking` DESC', [...], false)
+ 2 APPPATH\Controllers\Layanan_ibuhamil.php(144): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Layanan_ibuhamil->detail('2')
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan_ibuhamil))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-29 07:01:36 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'pb.nama_ibuhamil' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lb`.*, `bl`.`tgl_booking`, `bl`.`status`, `l`.`nama_layanan`, `u`.`nama` as `nama_user`, `pb`.`nama_ibuhamil`
+FROM `layanan_ibu_hamil` `lb`
+JOIN `booking_layanan` `bl` ON `bl`.`id_booking` = `lb`.`id_booking`
+JOIN `layanan` `l` ON `l`.`id_layanan` = `bl`.`id_layanan`
+JOIN `users` `u` ON `u`.`id_user` = `bl`.`id_user`
+JOIN `profil_ibu_hamil` `pb` ON `pb`.`id_ibu` = `bl`.`id_profil`
+WHERE `bl`.`id_profil` = \'2\'
+ORDER BY `bl`.`tgl_booking` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lb`.*, `bl`.`tgl_booking`, `bl`.`status`, `l`.`nama_layanan`, `u`.`nama` as `nama_user`, `pb`.`nama_ibuhamil`
+FROM `layanan_ibu_hamil` `lb`
+JOIN `booking_layanan` `bl` ON `bl`.`id_booking` = `lb`.`id_booking`
+JOIN `layanan` `l` ON `l`.`id_layanan` = `bl`.`id_layanan`
+JOIN `users` `u` ON `u`.`id_user` = `bl`.`id_user`
+JOIN `profil_ibu_hamil` `pb` ON `pb`.`id_ibu` = `bl`.`id_profil`
+WHERE `bl`.`id_profil` = \'2\'
+ORDER BY `bl`.`tgl_booking` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lb`.*, `bl`.`tgl_booking`, `bl`.`status`, `l`.`nama_layanan`, `u`.`nama` as `nama_user`, `pb`.`nama_ibuhamil`
+FROM `layanan_ibu_hamil` `lb`
+JOIN `booking_layanan` `bl` ON `bl`.`id_booking` = `lb`.`id_booking`
+JOIN `layanan` `l` ON `l`.`id_layanan` = `bl`.`id_layanan`
+JOIN `users` `u` ON `u`.`id_user` = `bl`.`id_user`
+JOIN `profil_ibu_hamil` `pb` ON `pb`.`id_ibu` = `bl`.`id_profil`
+WHERE `bl`.`id_profil` = :bl.id_profil:
+ORDER BY `bl`.`tgl_booking` DESC', [...], false)
+ 4 APPPATH\Controllers\Layanan_ibuhamil.php(144): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Layanan_ibuhamil->detail('2')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan_ibuhamil))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-29 07:01:36 --> [Caused by] mysqli_sql_exception: Unknown column 'pb.nama_ibuhamil' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `lb`.*, `bl`.`tgl_booking`, `bl`.`status`, `l`.`nama_layanan`, `u`.`nama` as `nama_user`, `pb`.`nama_ibuhamil`
+FROM `layanan_ibu_hamil` `lb`
+JOIN `booking_layanan` `bl` ON `bl`.`id_booking` = `lb`.`id_booking`
+JOIN `layanan` `l` ON `l`.`id_layanan` = `bl`.`id_layanan`
+JOIN `users` `u` ON `u`.`id_user` = `bl`.`id_user`
+JOIN `profil_ibu_hamil` `pb` ON `pb`.`id_ibu` = `bl`.`id_profil`
+WHERE `bl`.`id_profil` = \'2\'
+ORDER BY `bl`.`tgl_booking` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lb`.*, `bl`.`tgl_booking`, `bl`.`status`, `l`.`nama_layanan`, `u`.`nama` as `nama_user`, `pb`.`nama_ibuhamil`
+FROM `layanan_ibu_hamil` `lb`
+JOIN `booking_layanan` `bl` ON `bl`.`id_booking` = `lb`.`id_booking`
+JOIN `layanan` `l` ON `l`.`id_layanan` = `bl`.`id_layanan`
+JOIN `users` `u` ON `u`.`id_user` = `bl`.`id_user`
+JOIN `profil_ibu_hamil` `pb` ON `pb`.`id_ibu` = `bl`.`id_profil`
+WHERE `bl`.`id_profil` = \'2\'
+ORDER BY `bl`.`tgl_booking` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lb`.*, `bl`.`tgl_booking`, `bl`.`status`, `l`.`nama_layanan`, `u`.`nama` as `nama_user`, `pb`.`nama_ibuhamil`
+FROM `layanan_ibu_hamil` `lb`
+JOIN `booking_layanan` `bl` ON `bl`.`id_booking` = `lb`.`id_booking`
+JOIN `layanan` `l` ON `l`.`id_layanan` = `bl`.`id_layanan`
+JOIN `users` `u` ON `u`.`id_user` = `bl`.`id_user`
+JOIN `profil_ibu_hamil` `pb` ON `pb`.`id_ibu` = `bl`.`id_profil`
+WHERE `bl`.`id_profil` = \'2\'
+ORDER BY `bl`.`tgl_booking` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lb`.*, `bl`.`tgl_booking`, `bl`.`status`, `l`.`nama_layanan`, `u`.`nama` as `nama_user`, `pb`.`nama_ibuhamil`
+FROM `layanan_ibu_hamil` `lb`
+JOIN `booking_layanan` `bl` ON `bl`.`id_booking` = `lb`.`id_booking`
+JOIN `layanan` `l` ON `l`.`id_layanan` = `bl`.`id_layanan`
+JOIN `users` `u` ON `u`.`id_user` = `bl`.`id_user`
+JOIN `profil_ibu_hamil` `pb` ON `pb`.`id_ibu` = `bl`.`id_profil`
+WHERE `bl`.`id_profil` = :bl.id_profil:
+ORDER BY `bl`.`tgl_booking` DESC', [...], false)
+ 5 APPPATH\Controllers\Layanan_ibuhamil.php(144): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Layanan_ibuhamil->detail('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan_ibuhamil))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+ERROR - 2025-09-29 07:41:11 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'posyandu', 3306, '', 0)
+#1 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\User\Music\posyandu\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lb`.*, ...', Array, false)
+#4 C:\Users\User\Music\posyandu\app\Controllers\Layanan_ibuhamil.php(142): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\User\Music\posyandu\system\CodeIgniter.php(933): App\Controllers\Layanan_ibuhamil->detail('2')
+#6 C:\Users\User\Music\posyandu\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan_ibuhamil))
+#7 C:\Users\User\Music\posyandu\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Users\User\Music\posyandu\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\Users\User\Music\posyandu\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\Users\User\Music\posyandu\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\Users\User\Music\posyandu\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\User\Music\posyandu\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lb`.*, ...', Array, false)
+#3 C:\Users\User\Music\posyandu\app\Controllers\Layanan_ibuhamil.php(142): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\User\Music\posyandu\system\CodeIgniter.php(933): App\Controllers\Layanan_ibuhamil->detail('2')
+#5 C:\Users\User\Music\posyandu\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan_ibuhamil))
+#6 C:\Users\User\Music\posyandu\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\Users\User\Music\posyandu\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\Users\User\Music\posyandu\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\Users\User\Music\posyandu\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\Users\User\Music\posyandu\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#11 {main}
+CRITICAL - 2025-09-29 07:41:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: layanan_ibuhamil/detail/2]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lb`.*, `bl`.`tgl_booking`, `bl`.`status`, `l`.`nama_layanan`, `u`.`nama` as `nama_ibuhamil`
+FROM `layanan_ibu_hamil` `lb`
+JOIN `booking_layanan` `bl` ON `bl`.`id_booking` = `lb`.`id_booking`
+JOIN `layanan` `l` ON `l`.`id_layanan` = `bl`.`id_layanan`
+JOIN `users` `u` ON `u`.`id_user` = `bl`.`id_user`
+JOIN `profil_ibu_hamil` `pb` ON `pb`.`id_ibu` = `bl`.`id_profil`
+WHERE `bl`.`id_profil` = :bl.id_profil:
+ORDER BY `bl`.`tgl_booking` DESC', [...], false)
+ 3 APPPATH\Controllers\Layanan_ibuhamil.php(142): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Layanan_ibuhamil->detail('2')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan_ibuhamil))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-29 08:00:44 --> ErrorException: Undefined property: stdClass::$id_layanan_ibuhamil
+[Method: GET, Route: layanan_ibuhamil/detail/2]
+in APPPATH\Views\layanan_ibuhamil\detail.php on line 79.
+ 1 APPPATH\Views\layanan_ibuhamil\detail.php(79): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$id_layanan_ibuhamil', 'C:\\Users\\User\\Music\\posyandu\\app\\Views\\layanan_ibuhamil\\detail.php', 79)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\posyandu\\app\\Views\\layanan_ibuhamil\\detail.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('layanan_ibuhamil/detail', [], true)
+ 5 APPPATH\Controllers\Layanan_ibuhamil.php(152): view('layanan_ibuhamil/detail', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Layanan_ibuhamil->detail('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan_ibuhamil))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+ERROR - 2025-09-29 08:04:37 --> mysqli_sql_exception: Table 'posyandu.layanan_ibuhamil' doesn't exist in C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `layanan...', 0)
+#1 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `layanan...')
+#2 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `layanan...')
+#3 C:\Users\User\Music\posyandu\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `layanan...', Array, false)
+#4 C:\Users\User\Music\posyandu\app\Controllers\Layanan_ibuhamil.php(123): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\Users\User\Music\posyandu\system\CodeIgniter.php(933): App\Controllers\Layanan_ibuhamil->update()
+#6 C:\Users\User\Music\posyandu\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan_ibuhamil))
+#7 C:\Users\User\Music\posyandu\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Users\User\Music\posyandu\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\Users\User\Music\posyandu\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\Users\User\Music\posyandu\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\Users\User\Music\posyandu\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#12 {main}
+CRITICAL - 2025-09-29 08:04:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'posyandu.layanan_ibuhamil' doesn't exist
+[Method: POST, Route: layanan_ibuhamil/update]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `layanan_ibuhamil` SET `berat_badan` = :berat_badan:, `tekanan_darah` = :tekanan_darah:, `suplemen` = :suplemen:, `catatan` = :catatan:
+WHERE `id_layanan_ibuhamil` = :id_layanan_ibuhamil:', [...], false)
+ 2 APPPATH\Controllers\Layanan_ibuhamil.php(123): CodeIgniter\Database\BaseBuilder->update([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Layanan_ibuhamil->update()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan_ibuhamil))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-29 08:04:37 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'posyandu.layanan_ibuhamil' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `layanan_ibuhamil` SET `berat_badan` = \'55\', `tekanan_darah` = \'110/70\', `suplemen` = \'F\', `catatan` = \'-\'
+WHERE `id_layanan_ibuhamil` = \'2\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `layanan_ibuhamil` SET `berat_badan` = \'55\', `tekanan_darah` = \'110/70\', `suplemen` = \'F\', `catatan` = \'-\'
+WHERE `id_layanan_ibuhamil` = \'2\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `layanan_ibuhamil` SET `berat_badan` = :berat_badan:, `tekanan_darah` = :tekanan_darah:, `suplemen` = :suplemen:, `catatan` = :catatan:
+WHERE `id_layanan_ibuhamil` = :id_layanan_ibuhamil:', [...], false)
+ 4 APPPATH\Controllers\Layanan_ibuhamil.php(123): CodeIgniter\Database\BaseBuilder->update([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Layanan_ibuhamil->update()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan_ibuhamil))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-29 08:04:37 --> [Caused by] mysqli_sql_exception: Table 'posyandu.layanan_ibuhamil' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `layanan_ibuhamil` SET `berat_badan` = \'55\', `tekanan_darah` = \'110/70\', `suplemen` = \'F\', `catatan` = \'-\'
+WHERE `id_layanan_ibuhamil` = \'2\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `layanan_ibuhamil` SET `berat_badan` = \'55\', `tekanan_darah` = \'110/70\', `suplemen` = \'F\', `catatan` = \'-\'
+WHERE `id_layanan_ibuhamil` = \'2\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `layanan_ibuhamil` SET `berat_badan` = \'55\', `tekanan_darah` = \'110/70\', `suplemen` = \'F\', `catatan` = \'-\'
+WHERE `id_layanan_ibuhamil` = \'2\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `layanan_ibuhamil` SET `berat_badan` = :berat_badan:, `tekanan_darah` = :tekanan_darah:, `suplemen` = :suplemen:, `catatan` = :catatan:
+WHERE `id_layanan_ibuhamil` = :id_layanan_ibuhamil:', [...], false)
+ 5 APPPATH\Controllers\Layanan_ibuhamil.php(123): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Layanan_ibuhamil->update()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan_ibuhamil))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+ERROR - 2025-09-29 08:05:28 --> mysqli_sql_exception: Unknown column 'id_layanan_ibu]' in 'where clause' in C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\posyandu\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `layanan...', 0)
+#1 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `layanan...')
+#2 C:\Users\User\Music\posyandu\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `layanan...')
+#3 C:\Users\User\Music\posyandu\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `layanan...', Array, false)
+#4 C:\Users\User\Music\posyandu\app\Controllers\Layanan_ibuhamil.php(122): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\Users\User\Music\posyandu\system\CodeIgniter.php(933): App\Controllers\Layanan_ibuhamil->update()
+#6 C:\Users\User\Music\posyandu\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan_ibuhamil))
+#7 C:\Users\User\Music\posyandu\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Users\User\Music\posyandu\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\Users\User\Music\posyandu\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\Users\User\Music\posyandu\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\Users\User\Music\posyandu\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#12 {main}
+CRITICAL - 2025-09-29 08:05:28 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'id_layanan_ibu]' in 'where clause'
+[Method: POST, Route: layanan_ibuhamil/update]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `layanan_ibu_hamil` SET `berat_badan` = :berat_badan:, `tekanan_darah` = :tekanan_darah:, `suplemen` = :suplemen:, `catatan` = :catatan:
+WHERE `id_layanan_ibu]` IS NULL', [...], false)
+ 2 APPPATH\Controllers\Layanan_ibuhamil.php(122): CodeIgniter\Database\BaseBuilder->update([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Layanan_ibuhamil->update()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan_ibuhamil))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-29 08:05:28 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'id_layanan_ibu]' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `layanan_ibu_hamil` SET `berat_badan` = \'55\', `tekanan_darah` = \'110/70\', `suplemen` = \'F\', `catatan` = \'-\'
+WHERE `id_layanan_ibu]` IS NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `layanan_ibu_hamil` SET `berat_badan` = \'55\', `tekanan_darah` = \'110/70\', `suplemen` = \'F\', `catatan` = \'-\'
+WHERE `id_layanan_ibu]` IS NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `layanan_ibu_hamil` SET `berat_badan` = :berat_badan:, `tekanan_darah` = :tekanan_darah:, `suplemen` = :suplemen:, `catatan` = :catatan:
+WHERE `id_layanan_ibu]` IS NULL', [...], false)
+ 4 APPPATH\Controllers\Layanan_ibuhamil.php(122): CodeIgniter\Database\BaseBuilder->update([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Layanan_ibuhamil->update()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan_ibuhamil))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')
+CRITICAL - 2025-09-29 08:05:28 --> [Caused by] mysqli_sql_exception: Unknown column 'id_layanan_ibu]' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `layanan_ibu_hamil` SET `berat_badan` = \'55\', `tekanan_darah` = \'110/70\', `suplemen` = \'F\', `catatan` = \'-\'
+WHERE `id_layanan_ibu]` IS NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `layanan_ibu_hamil` SET `berat_badan` = \'55\', `tekanan_darah` = \'110/70\', `suplemen` = \'F\', `catatan` = \'-\'
+WHERE `id_layanan_ibu]` IS NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `layanan_ibu_hamil` SET `berat_badan` = \'55\', `tekanan_darah` = \'110/70\', `suplemen` = \'F\', `catatan` = \'-\'
+WHERE `id_layanan_ibu]` IS NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `layanan_ibu_hamil` SET `berat_badan` = :berat_badan:, `tekanan_darah` = :tekanan_darah:, `suplemen` = :suplemen:, `catatan` = :catatan:
+WHERE `id_layanan_ibu]` IS NULL', [...], false)
+ 5 APPPATH\Controllers\Layanan_ibuhamil.php(122): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Layanan_ibuhamil->update()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layanan_ibuhamil))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\posyandu\\public\\index.php')

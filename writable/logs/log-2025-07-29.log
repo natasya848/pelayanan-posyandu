@@ -1,0 +1,644 @@
+CRITICAL - 2025-07-29 03:00:58 --> ErrorException: Undefined variable $title
+[Method: GET, Route: instansi]
+in APPPATH\Views\instansi\v_instansi.php on line 6.
+ 1 APPPATH\Views\instansi\v_instansi.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\v_instansi.php', 6)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\v_instansi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('instansi/v_instansi', [], true)
+ 5 APPPATH\Controllers\Instansi.php(13): view('instansi/v_instansi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Instansi->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Instansi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 03:10:30 --> ErrorException: Undefined variable $title
+[Method: GET, Route: instansi/tambah]
+in APPPATH\Views\instansi\v_instansi.php on line 6.
+ 1 APPPATH\Views\instansi\v_instansi.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\v_instansi.php', 6)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\v_instansi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('instansi/v_instansi', [], true)
+ 5 APPPATH\Controllers\Instansi.php(28): view('instansi/v_instansi')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Instansi->tambah()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Instansi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 03:11:02 --> ErrorException: Undefined variable $title
+[Method: GET, Route: instansi/tambah]
+in APPPATH\Views\instansi\v_instansi.php on line 6.
+ 1 APPPATH\Views\instansi\v_instansi.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\v_instansi.php', 6)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\v_instansi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('instansi/v_instansi', [], true)
+ 5 APPPATH\Controllers\Instansi.php(32): view('instansi/v_instansi')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Instansi->tambah()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Instansi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 03:11:37 --> ErrorException: Undefined variable $title
+[Method: GET, Route: instansi/tambah]
+in APPPATH\Views\instansi\v_instansi.php on line 6.
+ 1 APPPATH\Views\instansi\v_instansi.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\v_instansi.php', 6)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\v_instansi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('instansi/v_instansi', [], true)
+ 5 APPPATH\Controllers\Instansi.php(32): view('instansi/v_instansi')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Instansi->tambah()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Instansi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 03:11:50 --> ErrorException: Undefined variable $title
+[Method: GET, Route: instansi/tambah]
+in APPPATH\Views\instansi\v_instansi.php on line 7.
+ 1 APPPATH\Views\instansi\v_instansi.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\v_instansi.php', 7)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\v_instansi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('instansi/v_instansi', [], true)
+ 5 APPPATH\Controllers\Instansi.php(32): view('instansi/v_instansi')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Instansi->tambah()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Instansi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 03:11:59 --> ErrorException: Undefined variable $title
+[Method: GET, Route: instansi/tambah]
+in APPPATH\Views\instansi\v_instansi.php on line 6.
+ 1 APPPATH\Views\instansi\v_instansi.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\v_instansi.php', 6)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\v_instansi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('instansi/v_instansi', [], true)
+ 5 APPPATH\Controllers\Instansi.php(32): view('instansi/v_instansi')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Instansi->tambah()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Instansi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 03:14:33 --> ErrorException: Undefined variable $instansi
+[Method: GET, Route: instansi/tambah]
+in APPPATH\Views\instansi\v_instansi.php on line 63.
+ 1 APPPATH\Views\instansi\v_instansi.php(63): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $instansi', 'C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\v_instansi.php', 63)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\v_instansi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('instansi/v_instansi', [], true)
+ 5 APPPATH\Controllers\Instansi.php(32): view('instansi/v_instansi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Instansi->tambah()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Instansi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 04:14:06 --> ErrorException: Attempt to read property "id_instansi" on array
+[Method: GET, Route: instansi]
+in APPPATH\Views\instansi\v_instansi.php on line 80.
+ 1 APPPATH\Views\instansi\v_instansi.php(80): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id_instansi" on array', 'C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\v_instansi.php', 80)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\v_instansi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('instansi/v_instansi', [], true)
+ 5 APPPATH\Controllers\Instansi.php(19): view('instansi/v_instansi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Instansi->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Instansi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 04:14:45 --> ErrorException: Attempt to read property "id_instansi" on array
+[Method: GET, Route: instansi]
+in APPPATH\Views\instansi\v_instansi.php on line 80.
+ 1 APPPATH\Views\instansi\v_instansi.php(80): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id_instansi" on array', 'C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\v_instansi.php', 80)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\v_instansi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('instansi/v_instansi', [], true)
+ 5 APPPATH\Controllers\Instansi.php(19): view('instansi/v_instansi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Instansi->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Instansi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 04:17:53 --> TypeError: Unsupported operand types: array - array
+[Method: GET, Route: instansi]
+in APPPATH\Views\instansi\v_instansi.php on line 90.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('instansi/v_instansi', [], true)
+ 4 APPPATH\Controllers\Instansi.php(19): view('instansi/v_instansi', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Instansi->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Instansi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+ERROR - 2025-07-29 06:51:30 --> mysqli_sql_exception: Column 'lokasi_lat' cannot be null in C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `la...', 0)
+#1 C:\Users\User\Music\dr\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `la...')
+#2 C:\Users\User\Music\dr\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `la...')
+#3 C:\Users\User\Music\dr\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `la...', Array, false)
+#4 C:\Users\User\Music\dr\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\User\Music\dr\system\BaseModel.php(843): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\User\Music\dr\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\User\Music\dr\app\Controllers\Laporan.php(64): CodeIgniter\Model->insert(Array)
+#8 C:\Users\User\Music\dr\system\CodeIgniter.php(933): App\Controllers\Laporan->simpan()
+#9 C:\Users\User\Music\dr\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+#10 C:\Users\User\Music\dr\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\User\Music\dr\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\User\Music\dr\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\User\Music\dr\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\User\Music\dr\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#15 {main}
+CRITICAL - 2025-07-29 06:51:30 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'lokasi_lat' cannot be null
+[Method: POST, Route: laporan/simpan]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `laporan` (`id_user`, `kategori`, `kategori_lainnya`, `judul`, `deskripsi`, `alamat_lengkap`, `lokasi_lat`, `lokasi_lng`) VALUES (:id_user:, :kategori:, :kategori_lainnya:, :judul:, :deskripsi:, :alamat_lengkap:, :lokasi_lat:, :lokasi_lng:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\Laporan.php(64): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->simpan()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 06:51:30 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'lokasi_lat' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `laporan` (`id_user`, `kategori`, `kategori_lainnya`, `judul`, `deskripsi`, `alamat_lengkap`, `lokasi_lat`, `lokasi_lng`) VALUES (1, \'Kebakaran\', NULL, \'Kebakaran cafe di botania\', \'kayanya karena listrik konslett,, cpt dtgaaaaaaaaaaaaaaaaaa\', \'Maybank KCP Botania - Batam, Ruko Botania Garden Blok A1 No. 1A, Jalan Tengku Sulung, Batam, Riau Islands, Sumatra, 29464, Indonesia\', NULL, NULL)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `laporan` (`id_user`, `kategori`, `kategori_lainnya`, `judul`, `deskripsi`, `alamat_lengkap`, `lokasi_lat`, `lokasi_lng`) VALUES (1, \'Kebakaran\', NULL, \'Kebakaran cafe di botania\', \'kayanya karena listrik konslett,, cpt dtgaaaaaaaaaaaaaaaaaa\', \'Maybank KCP Botania - Batam, Ruko Botania Garden Blok A1 No. 1A, Jalan Tengku Sulung, Batam, Riau Islands, Sumatra, 29464, Indonesia\', NULL, NULL)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `laporan` (`id_user`, `kategori`, `kategori_lainnya`, `judul`, `deskripsi`, `alamat_lengkap`, `lokasi_lat`, `lokasi_lng`) VALUES (:id_user:, :kategori:, :kategori_lainnya:, :judul:, :deskripsi:, :alamat_lengkap:, :lokasi_lat:, :lokasi_lng:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\Laporan.php(64): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->simpan()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 06:51:30 --> [Caused by] mysqli_sql_exception: Column 'lokasi_lat' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `laporan` (`id_user`, `kategori`, `kategori_lainnya`, `judul`, `deskripsi`, `alamat_lengkap`, `lokasi_lat`, `lokasi_lng`) VALUES (1, \'Kebakaran\', NULL, \'Kebakaran cafe di botania\', \'kayanya karena listrik konslett,, cpt dtgaaaaaaaaaaaaaaaaaa\', \'Maybank KCP Botania - Batam, Ruko Botania Garden Blok A1 No. 1A, Jalan Tengku Sulung, Batam, Riau Islands, Sumatra, 29464, Indonesia\', NULL, NULL)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `laporan` (`id_user`, `kategori`, `kategori_lainnya`, `judul`, `deskripsi`, `alamat_lengkap`, `lokasi_lat`, `lokasi_lng`) VALUES (1, \'Kebakaran\', NULL, \'Kebakaran cafe di botania\', \'kayanya karena listrik konslett,, cpt dtgaaaaaaaaaaaaaaaaaa\', \'Maybank KCP Botania - Batam, Ruko Botania Garden Blok A1 No. 1A, Jalan Tengku Sulung, Batam, Riau Islands, Sumatra, 29464, Indonesia\', NULL, NULL)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `laporan` (`id_user`, `kategori`, `kategori_lainnya`, `judul`, `deskripsi`, `alamat_lengkap`, `lokasi_lat`, `lokasi_lng`) VALUES (1, \'Kebakaran\', NULL, \'Kebakaran cafe di botania\', \'kayanya karena listrik konslett,, cpt dtgaaaaaaaaaaaaaaaaaa\', \'Maybank KCP Botania - Batam, Ruko Botania Garden Blok A1 No. 1A, Jalan Tengku Sulung, Batam, Riau Islands, Sumatra, 29464, Indonesia\', NULL, NULL)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `laporan` (`id_user`, `kategori`, `kategori_lainnya`, `judul`, `deskripsi`, `alamat_lengkap`, `lokasi_lat`, `lokasi_lng`) VALUES (:id_user:, :kategori:, :kategori_lainnya:, :judul:, :deskripsi:, :alamat_lengkap:, :lokasi_lat:, :lokasi_lng:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Laporan.php(64): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->simpan()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 06:53:33 --> ErrorException: Attempt to read property "lokasi_lat" on array
+[Method: GET, Route: laporan]
+in APPPATH\Views\laporan\v_laporan.php on line 67.
+ 1 APPPATH\Views\laporan\v_laporan.php(67): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "lokasi_lat" on array', 'C:\\Users\\User\\Music\\dr\\app\\Views\\laporan\\v_laporan.php', 67)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\laporan\\v_laporan.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('laporan/v_laporan', [], true)
+ 5 APPPATH\Controllers\Laporan.php(19): view('laporan/v_laporan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 06:53:55 --> ErrorException: Attempt to read property "latitude" on array
+[Method: GET, Route: laporan]
+in APPPATH\Views\laporan\v_laporan.php on line 67.
+ 1 APPPATH\Views\laporan\v_laporan.php(67): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "latitude" on array', 'C:\\Users\\User\\Music\\dr\\app\\Views\\laporan\\v_laporan.php', 67)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\laporan\\v_laporan.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('laporan/v_laporan', [], true)
+ 5 APPPATH\Controllers\Laporan.php(19): view('laporan/v_laporan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 06:54:27 --> ErrorException: Undefined array key "latitude"
+[Method: GET, Route: laporan]
+in APPPATH\Views\laporan\v_laporan.php on line 67.
+ 1 APPPATH\Views\laporan\v_laporan.php(67): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "latitude"', 'C:\\Users\\User\\Music\\dr\\app\\Views\\laporan\\v_laporan.php', 67)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\laporan\\v_laporan.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('laporan/v_laporan', [], true)
+ 5 APPPATH\Controllers\Laporan.php(19): view('laporan/v_laporan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 06:56:17 --> ErrorException: Undefined array key "nama"
+[Method: GET, Route: laporan]
+in APPPATH\Views\laporan\v_laporan.php on line 73.
+ 1 APPPATH\Views\laporan\v_laporan.php(73): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama"', 'C:\\Users\\User\\Music\\dr\\app\\Views\\laporan\\v_laporan.php', 73)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\laporan\\v_laporan.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('laporan/v_laporan', [], true)
+ 5 APPPATH\Controllers\Laporan.php(19): view('laporan/v_laporan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 07:06:46 --> Error: Call to undefined function word_limiter()
+[Method: GET, Route: laporan]
+in APPPATH\Views\laporan\v_laporan.php on line 110.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('laporan/v_laporan', [], true)
+ 4 APPPATH\Controllers\Laporan.php(19): view('laporan/v_laporan', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 07:13:42 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "["688874a63f094-webcam-toy-photo30.jpg","688874a63fad3-IMG_9146.JPG"]"
+[Method: GET, Route: uploads/foto_bukti/%5B%22688874a63f094-webcam-toy-photo30.jpg%22,%22688874a63fad3-IMG_9146.JPG%22%5D]
+in SYSTEMPATH\Router\Router.php on line 741.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('uploads/foto_bukti/["688874a63f094-webcam-toy-photo30.jpg","688874a63fad3-IMG_9146.JPG"]')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('uploads/foto_bukti/["688874a63f094-webcam-toy-photo30.jpg","688874a63fad3-IMG_9146.JPG"]')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 07:15:29 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "["688874a63f094-webcam-toy-photo30.jpg","688874a63fad3-IMG_9146.JPG"]"
+[Method: GET, Route: uploads/foto_bukti/%5B%22688874a63f094-webcam-toy-photo30.jpg%22,%22688874a63fad3-IMG_9146.JPG%22%5D]
+in SYSTEMPATH\Router\Router.php on line 741.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('uploads/foto_bukti/["688874a63f094-webcam-toy-photo30.jpg","688874a63fad3-IMG_9146.JPG"]')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('uploads/foto_bukti/["688874a63f094-webcam-toy-photo30.jpg","688874a63fad3-IMG_9146.JPG"]')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 07:30:45 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "["688874a63f094-webcam-toy-photo30.jpg","688874a63fad3-IMG_9146.JPG"]"
+[Method: GET, Route: uploads/foto_bukti/%5B%22688874a63f094-webcam-toy-photo30.jpg%22,%22688874a63fad3-IMG_9146.JPG%22%5D]
+in SYSTEMPATH\Router\Router.php on line 741.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('uploads/foto_bukti/["688874a63f094-webcam-toy-photo30.jpg","688874a63fad3-IMG_9146.JPG"]')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('uploads/foto_bukti/["688874a63f094-webcam-toy-photo30.jpg","688874a63fad3-IMG_9146.JPG"]')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 08:54:36 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\M_konfirmasi::getAllkonfirmasiWithUser
+[Method: GET, Route: konfirmasi]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\Konfirmasi.php(15): CodeIgniter\Model->__call('getAllkonfirmasiWithUser', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 09:00:42 --> Error: Cannot use object of type stdClass as array
+[Method: GET, Route: konfirmasi]
+in APPPATH\Views\konfirmasi\v_konfirmasi.php on line 69.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('konfirmasi/v_konfirmasi', [], true)
+ 4 APPPATH\Controllers\Konfirmasi.php(20): view('konfirmasi/v_konfirmasi', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 09:02:33 --> ErrorException: Undefined array key "nomor"
+[Method: GET, Route: konfirmasi]
+in APPPATH\Views\konfirmasi\v_konfirmasi.php on line 84.
+ 1 APPPATH\Views\konfirmasi\v_konfirmasi.php(84): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nomor"', 'C:\\Users\\User\\Music\\dr\\app\\Views\\konfirmasi\\v_konfirmasi.php', 84)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\konfirmasi\\v_konfirmasi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('konfirmasi/v_konfirmasi', [], true)
+ 5 APPPATH\Controllers\Konfirmasi.php(20): view('konfirmasi/v_konfirmasi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+ERROR - 2025-07-29 09:03:58 --> mysqli_sql_exception: Unknown column 'user.nomor' in 'field list' in C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `konfirm...', 0)
+#1 C:\Users\User\Music\dr\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `konfirm...')
+#2 C:\Users\User\Music\dr\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `konfirm...')
+#3 C:\Users\User\Music\dr\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `konfirm...', Array, false)
+#4 C:\Users\User\Music\dr\app\Models\M_konfirmasi.php(32): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\User\Music\dr\app\Controllers\Konfirmasi.php(15): App\Models\M_konfirmasi->getKonfirmasiLengkap()
+#6 C:\Users\User\Music\dr\system\CodeIgniter.php(933): App\Controllers\Konfirmasi->index()
+#7 C:\Users\User\Music\dr\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+#8 C:\Users\User\Music\dr\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Users\User\Music\dr\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\User\Music\dr\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Users\User\Music\dr\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Users\User\Music\dr\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#13 {main}
+CRITICAL - 2025-07-29 09:03:58 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'user.nomor' in 'field list'
+[Method: GET, Route: konfirmasi]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `konfirmasi`.*, `laporan`.`judul`, `laporan`.`kategori`, `laporan`.`status` AS `status_laporan`, `pelapor`.`nama` AS `nama_pelapor`, `admin`.`nama` AS `nama_admin`, `user`.`nomor`
+FROM `konfirmasi`
+JOIN `laporan` ON `laporan`.`id_laporan` = `konfirmasi`.`id_laporan`
+JOIN `user` AS `pelapor` ON `pelapor`.`id_user` = `laporan`.`id_user`
+JOIN `user` AS `admin` ON `admin`.`id_user` = `konfirmasi`.`id_admin`', [], false)
+ 2 APPPATH\Models\M_konfirmasi.php(32): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Konfirmasi.php(15): App\Models\M_konfirmasi->getKonfirmasiLengkap()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 09:03:58 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'user.nomor' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `konfirmasi`.*, `laporan`.`judul`, `laporan`.`kategori`, `laporan`.`status` AS `status_laporan`, `pelapor`.`nama` AS `nama_pelapor`, `admin`.`nama` AS `nama_admin`, `user`.`nomor`
+FROM `konfirmasi`
+JOIN `laporan` ON `laporan`.`id_laporan` = `konfirmasi`.`id_laporan`
+JOIN `user` AS `pelapor` ON `pelapor`.`id_user` = `laporan`.`id_user`
+JOIN `user` AS `admin` ON `admin`.`id_user` = `konfirmasi`.`id_admin`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `konfirmasi`.*, `laporan`.`judul`, `laporan`.`kategori`, `laporan`.`status` AS `status_laporan`, `pelapor`.`nama` AS `nama_pelapor`, `admin`.`nama` AS `nama_admin`, `user`.`nomor`
+FROM `konfirmasi`
+JOIN `laporan` ON `laporan`.`id_laporan` = `konfirmasi`.`id_laporan`
+JOIN `user` AS `pelapor` ON `pelapor`.`id_user` = `laporan`.`id_user`
+JOIN `user` AS `admin` ON `admin`.`id_user` = `konfirmasi`.`id_admin`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `konfirmasi`.*, `laporan`.`judul`, `laporan`.`kategori`, `laporan`.`status` AS `status_laporan`, `pelapor`.`nama` AS `nama_pelapor`, `admin`.`nama` AS `nama_admin`, `user`.`nomor`
+FROM `konfirmasi`
+JOIN `laporan` ON `laporan`.`id_laporan` = `konfirmasi`.`id_laporan`
+JOIN `user` AS `pelapor` ON `pelapor`.`id_user` = `laporan`.`id_user`
+JOIN `user` AS `admin` ON `admin`.`id_user` = `konfirmasi`.`id_admin`', [], false)
+ 4 APPPATH\Models\M_konfirmasi.php(32): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Konfirmasi.php(15): App\Models\M_konfirmasi->getKonfirmasiLengkap()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 09:03:58 --> [Caused by] mysqli_sql_exception: Unknown column 'user.nomor' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `konfirmasi`.*, `laporan`.`judul`, `laporan`.`kategori`, `laporan`.`status` AS `status_laporan`, `pelapor`.`nama` AS `nama_pelapor`, `admin`.`nama` AS `nama_admin`, `user`.`nomor`
+FROM `konfirmasi`
+JOIN `laporan` ON `laporan`.`id_laporan` = `konfirmasi`.`id_laporan`
+JOIN `user` AS `pelapor` ON `pelapor`.`id_user` = `laporan`.`id_user`
+JOIN `user` AS `admin` ON `admin`.`id_user` = `konfirmasi`.`id_admin`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `konfirmasi`.*, `laporan`.`judul`, `laporan`.`kategori`, `laporan`.`status` AS `status_laporan`, `pelapor`.`nama` AS `nama_pelapor`, `admin`.`nama` AS `nama_admin`, `user`.`nomor`
+FROM `konfirmasi`
+JOIN `laporan` ON `laporan`.`id_laporan` = `konfirmasi`.`id_laporan`
+JOIN `user` AS `pelapor` ON `pelapor`.`id_user` = `laporan`.`id_user`
+JOIN `user` AS `admin` ON `admin`.`id_user` = `konfirmasi`.`id_admin`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `konfirmasi`.*, `laporan`.`judul`, `laporan`.`kategori`, `laporan`.`status` AS `status_laporan`, `pelapor`.`nama` AS `nama_pelapor`, `admin`.`nama` AS `nama_admin`, `user`.`nomor`
+FROM `konfirmasi`
+JOIN `laporan` ON `laporan`.`id_laporan` = `konfirmasi`.`id_laporan`
+JOIN `user` AS `pelapor` ON `pelapor`.`id_user` = `laporan`.`id_user`
+JOIN `user` AS `admin` ON `admin`.`id_user` = `konfirmasi`.`id_admin`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `konfirmasi`.*, `laporan`.`judul`, `laporan`.`kategori`, `laporan`.`status` AS `status_laporan`, `pelapor`.`nama` AS `nama_pelapor`, `admin`.`nama` AS `nama_admin`, `user`.`nomor`
+FROM `konfirmasi`
+JOIN `laporan` ON `laporan`.`id_laporan` = `konfirmasi`.`id_laporan`
+JOIN `user` AS `pelapor` ON `pelapor`.`id_user` = `laporan`.`id_user`
+JOIN `user` AS `admin` ON `admin`.`id_user` = `konfirmasi`.`id_admin`', [], false)
+ 5 APPPATH\Models\M_konfirmasi.php(32): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Konfirmasi.php(15): App\Models\M_konfirmasi->getKonfirmasiLengkap()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 09:04:10 --> ErrorException: Undefined array key "deskripsi"
+[Method: GET, Route: konfirmasi]
+in APPPATH\Views\konfirmasi\v_konfirmasi.php on line 87.
+ 1 APPPATH\Views\konfirmasi\v_konfirmasi.php(87): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "deskripsi"', 'C:\\Users\\User\\Music\\dr\\app\\Views\\konfirmasi\\v_konfirmasi.php', 87)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\konfirmasi\\v_konfirmasi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('konfirmasi/v_konfirmasi', [], true)
+ 5 APPPATH\Controllers\Konfirmasi.php(20): view('konfirmasi/v_konfirmasi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 09:04:36 --> ErrorException: Undefined array key "alamat_lengkap"
+[Method: GET, Route: konfirmasi]
+in APPPATH\Views\konfirmasi\v_konfirmasi.php on line 90.
+ 1 APPPATH\Views\konfirmasi\v_konfirmasi.php(90): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "alamat_lengkap"', 'C:\\Users\\User\\Music\\dr\\app\\Views\\konfirmasi\\v_konfirmasi.php', 90)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\konfirmasi\\v_konfirmasi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('konfirmasi/v_konfirmasi', [], true)
+ 5 APPPATH\Controllers\Konfirmasi.php(20): view('konfirmasi/v_konfirmasi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 09:04:49 --> ErrorException: Undefined array key "foto_bukti"
+[Method: GET, Route: konfirmasi]
+in APPPATH\Views\konfirmasi\v_konfirmasi.php on line 94.
+ 1 APPPATH\Views\konfirmasi\v_konfirmasi.php(94): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "foto_bukti"', 'C:\\Users\\User\\Music\\dr\\app\\Views\\konfirmasi\\v_konfirmasi.php', 94)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\konfirmasi\\v_konfirmasi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('konfirmasi/v_konfirmasi', [], true)
+ 5 APPPATH\Controllers\Konfirmasi.php(20): view('konfirmasi/v_konfirmasi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 09:05:01 --> ErrorException: Undefined array key "nama_instansi"
+[Method: GET, Route: konfirmasi]
+in APPPATH\Views\konfirmasi\v_konfirmasi.php on line 169.
+ 1 APPPATH\Views\konfirmasi\v_konfirmasi.php(169): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_instansi"', 'C:\\Users\\User\\Music\\dr\\app\\Views\\konfirmasi\\v_konfirmasi.php', 169)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\konfirmasi\\v_konfirmasi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('konfirmasi/v_konfirmasi', [], true)
+ 5 APPPATH\Controllers\Konfirmasi.php(20): view('konfirmasi/v_konfirmasi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 09:10:44 --> ErrorException: Attempt to read property "id_konfirmasi" on array
+[Method: GET, Route: konfirmasi]
+in APPPATH\Views\konfirmasi\v_konfirmasi.php on line 170.
+ 1 APPPATH\Views\konfirmasi\v_konfirmasi.php(170): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id_konfirmasi" on array', 'C:\\Users\\User\\Music\\dr\\app\\Views\\konfirmasi\\v_konfirmasi.php', 170)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\konfirmasi\\v_konfirmasi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('konfirmasi/v_konfirmasi', [], true)
+ 5 APPPATH\Controllers\Konfirmasi.php(20): view('konfirmasi/v_konfirmasi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 09:11:29 --> ErrorException: Undefined variable $instansi
+[Method: GET, Route: konfirmasi]
+in APPPATH\Views\konfirmasi\v_konfirmasi.php on line 172.
+ 1 APPPATH\Views\konfirmasi\v_konfirmasi.php(172): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $instansi', 'C:\\Users\\User\\Music\\dr\\app\\Views\\konfirmasi\\v_konfirmasi.php', 172)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\konfirmasi\\v_konfirmasi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('konfirmasi/v_konfirmasi', [], true)
+ 5 APPPATH\Controllers\Konfirmasi.php(20): view('konfirmasi/v_konfirmasi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 09:12:36 --> Error: Cannot use object of type stdClass as array
+[Method: GET, Route: konfirmasi]
+in APPPATH\Views\konfirmasi\v_konfirmasi.php on line 173.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('konfirmasi/v_konfirmasi', [], true)
+ 4 APPPATH\Controllers\Konfirmasi.php(23): view('konfirmasi/v_konfirmasi', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 09:12:45 --> ErrorException: Undefined array key "catatan"
+[Method: GET, Route: konfirmasi]
+in APPPATH\Views\konfirmasi\v_konfirmasi.php on line 179.
+ 1 APPPATH\Views\konfirmasi\v_konfirmasi.php(179): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "catatan"', 'C:\\Users\\User\\Music\\dr\\app\\Views\\konfirmasi\\v_konfirmasi.php', 179)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\konfirmasi\\v_konfirmasi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('konfirmasi/v_konfirmasi', [], true)
+ 5 APPPATH\Controllers\Konfirmasi.php(23): view('konfirmasi/v_konfirmasi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 09:17:47 --> ErrorException: Undefined property: App\Controllers\Konfirmasi::$db
+[Method: POST, Route: konfirmasi/update_instansi]
+in APPPATH\Controllers\Konfirmasi.php on line 33.
+ 1 APPPATH\Controllers\Konfirmasi.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Konfirmasi::$db', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Konfirmasi.php', 33)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->update_instansi()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 09:18:36 --> ErrorException: Undefined property: App\Controllers\Konfirmasi::$db
+[Method: POST, Route: konfirmasi/update_instansi]
+in APPPATH\Controllers\Konfirmasi.php on line 33.
+ 1 APPPATH\Controllers\Konfirmasi.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Konfirmasi::$db', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Konfirmasi.php', 33)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->update_instansi()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 09:22:38 --> Error: Cannot use object of type stdClass as array
+[Method: GET, Route: konfirmasi]
+in APPPATH\Views\konfirmasi\v_konfirmasi.php on line 175.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('konfirmasi/v_konfirmasi', [], true)
+ 4 APPPATH\Controllers\Konfirmasi.php(23): view('konfirmasi/v_konfirmasi', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 09:22:54 --> ErrorException: Undefined property: App\Controllers\Konfirmasi::$db
+[Method: POST, Route: konfirmasi/update_instansi]
+in APPPATH\Controllers\Konfirmasi.php on line 34.
+ 1 APPPATH\Controllers\Konfirmasi.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Konfirmasi::$db', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Konfirmasi.php', 34)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->update_instansi()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 09:24:05 --> ErrorException: Attempt to read property "id_instansi" on array
+[Method: GET, Route: konfirmasi]
+in APPPATH\Views\konfirmasi\v_konfirmasi.php on line 175.
+ 1 APPPATH\Views\konfirmasi\v_konfirmasi.php(175): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id_instansi" on array', 'C:\\Users\\User\\Music\\dr\\app\\Views\\konfirmasi\\v_konfirmasi.php', 175)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\konfirmasi\\v_konfirmasi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('konfirmasi/v_konfirmasi', [], true)
+ 5 APPPATH\Controllers\Konfirmasi.php(23): view('konfirmasi/v_konfirmasi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-07-29 09:24:59 --> ErrorException: Undefined property: App\Controllers\Konfirmasi::$db
+[Method: POST, Route: konfirmasi/update_instansi]
+in APPPATH\Controllers\Konfirmasi.php on line 34.
+ 1 APPPATH\Controllers\Konfirmasi.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Konfirmasi::$db', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Konfirmasi.php', 34)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Konfirmasi->update_instansi()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Konfirmasi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')

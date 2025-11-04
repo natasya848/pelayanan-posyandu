@@ -1,0 +1,119 @@
+CRITICAL - 2025-08-09 02:49:10 --> ErrorException: Undefined variable $notifikasi
+[Method: GET, Route: notifikasi/edit/2]
+in APPPATH\Views\notif\edit.php on line 34.
+ 1 APPPATH\Views\notif\edit.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $notifikasi', 'C:\\Users\\User\\Music\\dr\\app\\Views\\notif\\edit.php', 34)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\notif\\edit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('notif/edit', [], true)
+ 5 APPPATH\Controllers\Notifikasi.php(182): view('notif/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Notifikasi->edit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Notifikasi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-09 02:49:57 --> ErrorException: Attempt to read property "id_notif" on array
+[Method: GET, Route: notifikasi/edit/2]
+in APPPATH\Views\notif\edit.php on line 34.
+ 1 APPPATH\Views\notif\edit.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id_notif" on array', 'C:\\Users\\User\\Music\\dr\\app\\Views\\notif\\edit.php', 34)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\notif\\edit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('notif/edit', [], true)
+ 5 APPPATH\Controllers\Notifikasi.php(182): view('notif/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Notifikasi->edit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Notifikasi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-09 02:50:09 --> ErrorException: Undefined variable $data
+[Method: GET, Route: notifikasi/edit/2]
+in APPPATH\Views\notif\edit.php on line 48.
+ 1 APPPATH\Views\notif\edit.php(48): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'C:\\Users\\User\\Music\\dr\\app\\Views\\notif\\edit.php', 48)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\notif\\edit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('notif/edit', [], true)
+ 5 APPPATH\Controllers\Notifikasi.php(182): view('notif/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Notifikasi->edit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Notifikasi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-09 02:52:02 --> ErrorException: Undefined variable $notif
+[Method: GET, Route: notifikasi/edit/2]
+in APPPATH\Views\notif\edit.php on line 34.
+ 1 APPPATH\Views\notif\edit.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $notif', 'C:\\Users\\User\\Music\\dr\\app\\Views\\notif\\edit.php', 34)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\notif\\edit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('notif/edit', [], true)
+ 5 APPPATH\Controllers\Notifikasi.php(183): view('notif/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Notifikasi->edit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Notifikasi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-09 02:52:17 --> Error: Cannot use object of type stdClass as array
+[Method: GET, Route: notifikasi/edit/2]
+in APPPATH\Views\notif\edit.php on line 34.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('notif/edit', [], true)
+ 4 APPPATH\Controllers\Notifikasi.php(183): view('notif/edit', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Notifikasi->edit('2')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Notifikasi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-09 02:55:05 --> ErrorException: Attempt to read property "id_laporan" on array
+[Method: GET, Route: notifikasi/edit/2]
+in APPPATH\Views\notif\edit.php on line 48.
+ 1 APPPATH\Views\notif\edit.php(48): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id_laporan" on array', 'C:\\Users\\User\\Music\\dr\\app\\Views\\notif\\edit.php', 48)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\notif\\edit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('notif/edit', [], true)
+ 5 APPPATH\Controllers\Notifikasi.php(183): view('notif/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Notifikasi->edit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Notifikasi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-09 02:55:50 --> ErrorException: Undefined property: stdClass::$judul_manual
+[Method: GET, Route: notifikasi/edit/2]
+in APPPATH\Views\notif\edit.php on line 58.
+ 1 APPPATH\Views\notif\edit.php(58): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$judul_manual', 'C:\\Users\\User\\Music\\dr\\app\\Views\\notif\\edit.php', 58)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\notif\\edit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('notif/edit', [], true)
+ 5 APPPATH\Controllers\Notifikasi.php(183): view('notif/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Notifikasi->edit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Notifikasi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-09 02:58:41 --> ErrorException: Undefined variable $kabupaten
+[Method: GET, Route: notifikasi/edit/2]
+in APPPATH\Views\notif\edit.php on line 96.
+ 1 APPPATH\Views\notif\edit.php(96): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $kabupaten', 'C:\\Users\\User\\Music\\dr\\app\\Views\\notif\\edit.php', 96)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\notif\\edit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('notif/edit', [], true)
+ 5 APPPATH\Controllers\Notifikasi.php(183): view('notif/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Notifikasi->edit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Notifikasi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')

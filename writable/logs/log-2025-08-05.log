@@ -1,0 +1,1543 @@
+CRITICAL - 2025-08-05 03:32:19 --> ErrorException: Undefined array key "id"
+[Method: POST, Route: aktivasi/cek]
+in APPPATH\Controllers\Aktivasi.php on line 26.
+ 1 APPPATH\Controllers\Aktivasi.php(26): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Aktivasi.php', 26)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Aktivasi->cek()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Aktivasi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 03:43:49 --> Error: Class "App\Models\UserModel" not found
+[Method: POST, Route: aktivasi/kirimulang]
+in APPPATH\Controllers\Aktivasi.php on line 42.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Aktivasi->kirimUlangKode()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Aktivasi))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 03:44:07 --> ErrorException: Undefined array key "id"
+[Method: POST, Route: aktivasi/kirimulang]
+in APPPATH\Controllers\Aktivasi.php on line 55.
+ 1 APPPATH\Controllers\Aktivasi.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Aktivasi.php', 55)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Aktivasi->kirimUlangKode()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Aktivasi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 03:44:21 --> Error: Call to undefined method App\Controllers\Aktivasi::kirimEmailAktivasi()
+[Method: POST, Route: aktivasi/kirimulang]
+in APPPATH\Controllers\Aktivasi.php on line 60.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Aktivasi->kirimUlangKode()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Aktivasi))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 03:55:29 --> ErrorException: Undefined property: App\Controllers\Masyarakat::$userModel
+[Method: GET, Route: masyarakat]
+in APPPATH\Controllers\Masyarakat.php on line 14.
+ 1 APPPATH\Controllers\Masyarakat.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Masyarakat::$userModel', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Masyarakat.php', 14)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 03:56:01 --> ErrorException: Undefined array key "provinsi"
+[Method: GET, Route: masyarakat]
+in APPPATH\Controllers\Masyarakat.php on line 16.
+ 1 APPPATH\Controllers\Masyarakat.php(16): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "provinsi"', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Masyarakat.php', 16)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 03:56:11 --> ErrorException: Undefined property: App\Controllers\Masyarakat::$db
+[Method: GET, Route: masyarakat]
+in APPPATH\Controllers\Masyarakat.php on line 20.
+ 1 APPPATH\Controllers\Masyarakat.php(20): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Masyarakat::$db', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Masyarakat.php', 20)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+ERROR - 2025-08-05 03:58:06 --> mysqli_sql_exception: Unknown column 'provinsi' in 'where clause' in C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\User\Music\dr\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\User\Music\dr\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\User\Music\dr\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\User\Music\dr\app\Controllers\Masyarakat.php(32): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\User\Music\dr\system\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+#6 C:\Users\User\Music\dr\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+#7 C:\Users\User\Music\dr\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Users\User\Music\dr\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\Users\User\Music\dr\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\Users\User\Music\dr\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\Users\User\Music\dr\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#12 {main}
+CRITICAL - 2025-08-05 03:58:06 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'provinsi' in 'where clause'
+[Method: GET, Route: masyarakat]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `laporan`
+WHERE `status` = :status:
+AND `provinsi` = :provinsi:
+AND `kabupaten` = :kabupaten:
+ORDER BY `waktu_lapor` DESC', [...], false)
+ 2 APPPATH\Controllers\Masyarakat.php(32): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 03:58:06 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'provinsi' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `laporan`
+WHERE `status` = \'Dikonfirmasi\'
+AND `provinsi` = \'31\'
+AND `kabupaten` = \'32\'
+ORDER BY `waktu_lapor` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `laporan`
+WHERE `status` = \'Dikonfirmasi\'
+AND `provinsi` = \'31\'
+AND `kabupaten` = \'32\'
+ORDER BY `waktu_lapor` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `laporan`
+WHERE `status` = :status:
+AND `provinsi` = :provinsi:
+AND `kabupaten` = :kabupaten:
+ORDER BY `waktu_lapor` DESC', [...], false)
+ 4 APPPATH\Controllers\Masyarakat.php(32): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 03:58:06 --> [Caused by] mysqli_sql_exception: Unknown column 'provinsi' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `laporan`
+WHERE `status` = \'Dikonfirmasi\'
+AND `provinsi` = \'31\'
+AND `kabupaten` = \'32\'
+ORDER BY `waktu_lapor` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `laporan`
+WHERE `status` = \'Dikonfirmasi\'
+AND `provinsi` = \'31\'
+AND `kabupaten` = \'32\'
+ORDER BY `waktu_lapor` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `laporan`
+WHERE `status` = \'Dikonfirmasi\'
+AND `provinsi` = \'31\'
+AND `kabupaten` = \'32\'
+ORDER BY `waktu_lapor` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `laporan`
+WHERE `status` = :status:
+AND `provinsi` = :provinsi:
+AND `kabupaten` = :kabupaten:
+ORDER BY `waktu_lapor` DESC', [...], false)
+ 5 APPPATH\Controllers\Masyarakat.php(32): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 04:09:19 --> ErrorException: Undefined variable $nama_kabupaten
+[Method: GET, Route: masyarakat]
+in APPPATH\Views\masyarakat\dashboard.php on line 81.
+ 1 APPPATH\Views\masyarakat\dashboard.php(81): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nama_kabupaten', 'C:\\Users\\User\\Music\\dr\\app\\Views\\masyarakat\\dashboard.php', 81)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\masyarakat\\dashboard.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('masyarakat/dashboard', [], true)
+ 5 APPPATH\Controllers\Masyarakat.php(35): view('masyarakat/dashboard', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+ERROR - 2025-08-05 04:09:43 --> mysqli_sql_exception: Table 'darurat.himbauan' doesn't exist in C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php(327): mysqli->query('\r\n            S...', 0)
+#1 C:\Users\User\Music\dr\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 C:\Users\User\Music\dr\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 C:\Users\User\Music\dr\app\Controllers\Masyarakat.php(25): CodeIgniter\Database\BaseConnection->query('\r\n            S...', Array)
+#4 C:\Users\User\Music\dr\system\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+#5 C:\Users\User\Music\dr\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+#6 C:\Users\User\Music\dr\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\Users\User\Music\dr\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\Users\User\Music\dr\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\Users\User\Music\dr\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\Users\User\Music\dr\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#11 {main}
+CRITICAL - 2025-08-05 04:09:43 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'darurat.himbauan' doesn't exist
+[Method: GET, Route: masyarakat]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 APPPATH\Controllers\Masyarakat.php(25): CodeIgniter\Database\BaseConnection->query('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM himbauan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = ? AND h.kabupaten_id = ?
+            ORDER BY h.created_at DESC
+        ', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 04:09:43 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'darurat.himbauan' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM himbauan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.created_at DESC
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM himbauan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.created_at DESC
+        ')
+ 3 APPPATH\Controllers\Masyarakat.php(25): CodeIgniter\Database\BaseConnection->query('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM himbauan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = ? AND h.kabupaten_id = ?
+            ORDER BY h.created_at DESC
+        ', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 04:09:43 --> [Caused by] mysqli_sql_exception: Table 'darurat.himbauan' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM himbauan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.created_at DESC
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM himbauan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.created_at DESC
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM himbauan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.created_at DESC
+        ')
+ 4 APPPATH\Controllers\Masyarakat.php(25): CodeIgniter\Database\BaseConnection->query('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM himbauan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = ? AND h.kabupaten_id = ?
+            ORDER BY h.created_at DESC
+        ', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+ERROR - 2025-08-05 04:09:52 --> mysqli_sql_exception: Unknown column 'h.created_at' in 'field list' in C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php(327): mysqli->query('\r\n            S...', 0)
+#1 C:\Users\User\Music\dr\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 C:\Users\User\Music\dr\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 C:\Users\User\Music\dr\app\Controllers\Masyarakat.php(25): CodeIgniter\Database\BaseConnection->query('\r\n            S...', Array)
+#4 C:\Users\User\Music\dr\system\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+#5 C:\Users\User\Music\dr\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+#6 C:\Users\User\Music\dr\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\Users\User\Music\dr\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\Users\User\Music\dr\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\Users\User\Music\dr\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\Users\User\Music\dr\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#11 {main}
+CRITICAL - 2025-08-05 04:09:52 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'h.created_at' in 'field list'
+[Method: GET, Route: masyarakat]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 APPPATH\Controllers\Masyarakat.php(25): CodeIgniter\Database\BaseConnection->query('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = ? AND h.kabupaten_id = ?
+            ORDER BY h.created_at DESC
+        ', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 04:09:52 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'h.created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.created_at DESC
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.created_at DESC
+        ')
+ 3 APPPATH\Controllers\Masyarakat.php(25): CodeIgniter\Database\BaseConnection->query('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = ? AND h.kabupaten_id = ?
+            ORDER BY h.created_at DESC
+        ', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 04:09:52 --> [Caused by] mysqli_sql_exception: Unknown column 'h.created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.created_at DESC
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.created_at DESC
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.created_at DESC
+        ')
+ 4 APPPATH\Controllers\Masyarakat.php(25): CodeIgniter\Database\BaseConnection->query('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = ? AND h.kabupaten_id = ?
+            ORDER BY h.created_at DESC
+        ', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+ERROR - 2025-08-05 04:10:22 --> mysqli_sql_exception: Unknown column 'h.created_at' in 'field list' in C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php(327): mysqli->query('\r\n            S...', 0)
+#1 C:\Users\User\Music\dr\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 C:\Users\User\Music\dr\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 C:\Users\User\Music\dr\app\Controllers\Masyarakat.php(25): CodeIgniter\Database\BaseConnection->query('\r\n            S...', Array)
+#4 C:\Users\User\Music\dr\system\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+#5 C:\Users\User\Music\dr\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+#6 C:\Users\User\Music\dr\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\Users\User\Music\dr\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\Users\User\Music\dr\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\Users\User\Music\dr\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\Users\User\Music\dr\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#11 {main}
+CRITICAL - 2025-08-05 04:10:22 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'h.created_at' in 'field list'
+[Method: GET, Route: masyarakat]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 APPPATH\Controllers\Masyarakat.php(25): CodeIgniter\Database\BaseConnection->query('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = ? AND h.kabupaten_id = ?
+            ORDER BY h.waktu_lapor DESC
+        ', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 04:10:22 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'h.created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.waktu_lapor DESC
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.waktu_lapor DESC
+        ')
+ 3 APPPATH\Controllers\Masyarakat.php(25): CodeIgniter\Database\BaseConnection->query('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = ? AND h.kabupaten_id = ?
+            ORDER BY h.waktu_lapor DESC
+        ', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 04:10:22 --> [Caused by] mysqli_sql_exception: Unknown column 'h.created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.waktu_lapor DESC
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.waktu_lapor DESC
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.waktu_lapor DESC
+        ')
+ 4 APPPATH\Controllers\Masyarakat.php(25): CodeIgniter\Database\BaseConnection->query('
+            SELECT h.judul, h.deskripsi, h.created_at, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = ? AND h.kabupaten_id = ?
+            ORDER BY h.waktu_lapor DESC
+        ', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+ERROR - 2025-08-05 04:10:35 --> mysqli_sql_exception: Unknown column 'h.id_instansi' in 'on clause' in C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php(327): mysqli->query('\r\n            S...', 0)
+#1 C:\Users\User\Music\dr\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 C:\Users\User\Music\dr\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 C:\Users\User\Music\dr\app\Controllers\Masyarakat.php(25): CodeIgniter\Database\BaseConnection->query('\r\n            S...', Array)
+#4 C:\Users\User\Music\dr\system\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+#5 C:\Users\User\Music\dr\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+#6 C:\Users\User\Music\dr\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\Users\User\Music\dr\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\Users\User\Music\dr\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\Users\User\Music\dr\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\Users\User\Music\dr\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#11 {main}
+CRITICAL - 2025-08-05 04:10:35 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'h.id_instansi' in 'on clause'
+[Method: GET, Route: masyarakat]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 APPPATH\Controllers\Masyarakat.php(25): CodeIgniter\Database\BaseConnection->query('
+            SELECT h.judul, h.deskripsi, h.waktu_lapor, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = ? AND h.kabupaten_id = ?
+            ORDER BY h.waktu_lapor DESC
+        ', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 04:10:35 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'h.id_instansi' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT h.judul, h.deskripsi, h.waktu_lapor, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.waktu_lapor DESC
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT h.judul, h.deskripsi, h.waktu_lapor, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.waktu_lapor DESC
+        ')
+ 3 APPPATH\Controllers\Masyarakat.php(25): CodeIgniter\Database\BaseConnection->query('
+            SELECT h.judul, h.deskripsi, h.waktu_lapor, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = ? AND h.kabupaten_id = ?
+            ORDER BY h.waktu_lapor DESC
+        ', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 04:10:35 --> [Caused by] mysqli_sql_exception: Unknown column 'h.id_instansi' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('
+            SELECT h.judul, h.deskripsi, h.waktu_lapor, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.waktu_lapor DESC
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT h.judul, h.deskripsi, h.waktu_lapor, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.waktu_lapor DESC
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT h.judul, h.deskripsi, h.waktu_lapor, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.waktu_lapor DESC
+        ')
+ 4 APPPATH\Controllers\Masyarakat.php(25): CodeIgniter\Database\BaseConnection->query('
+            SELECT h.judul, h.deskripsi, h.waktu_lapor, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = ? AND h.kabupaten_id = ?
+            ORDER BY h.waktu_lapor DESC
+        ', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 04:10:43 --> ErrorException: Undefined variable $himbauan
+[Method: GET, Route: masyarakat]
+in APPPATH\Controllers\Masyarakat.php on line 37.
+ 1 APPPATH\Controllers\Masyarakat.php(37): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $himbauan', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Masyarakat.php', 37)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 04:10:50 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "home_masyarakat.php"
+[Method: GET, Route: masyarakat]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('home_masyarakat.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('home_masyarakat', [], true)
+ 3 APPPATH\Controllers\Masyarakat.php(36): view('home_masyarakat', [])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 04:11:03 --> ErrorException: Undefined variable $nama_kabupaten
+[Method: GET, Route: masyarakat]
+in APPPATH\Views\masyarakat\dashboard.php on line 81.
+ 1 APPPATH\Views\masyarakat\dashboard.php(81): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nama_kabupaten', 'C:\\Users\\User\\Music\\dr\\app\\Views\\masyarakat\\dashboard.php', 81)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\masyarakat\\dashboard.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('masyarakat/dashboard', [], true)
+ 5 APPPATH\Controllers\Masyarakat.php(36): view('masyarakat/dashboard', [])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 04:51:13 --> Error: Cannot use object of type stdClass as array
+[Method: GET, Route: masyarakat/profil]
+in APPPATH\Views\masyarakat\profile.php on line 48.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('masyarakat/profile', [], true)
+ 4 APPPATH\Controllers\Masyarakat.php(53): view('masyarakat/profile', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->profil()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+ERROR - 2025-08-05 07:04:38 --> mysqli_sql_exception: Unknown column 'DISTINCT' in 'field list' in C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `DISTINC...', 0)
+#1 C:\Users\User\Music\dr\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `DISTINC...')
+#2 C:\Users\User\Music\dr\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `DISTINC...')
+#3 C:\Users\User\Music\dr\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `DISTINC...', Array, false)
+#4 C:\Users\User\Music\dr\app\Controllers\Masyarakat.php(58): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\User\Music\dr\system\CodeIgniter.php(933): App\Controllers\Masyarakat->getProvinsi()
+#6 C:\Users\User\Music\dr\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+#7 C:\Users\User\Music\dr\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Users\User\Music\dr\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\Users\User\Music\dr\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\Users\User\Music\dr\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\Users\User\Music\dr\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#12 {main}
+CRITICAL - 2025-08-05 07:04:38 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'DISTINCT' in 'field list'
+[Method: GET, Route: masyarakat/get_provinsi]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `DISTINCT` `provinsi_id`, `provinsi`
+FROM `wilayah`', [], false)
+ 2 APPPATH\Controllers\Masyarakat.php(58): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->getProvinsi()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 07:04:38 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'DISTINCT' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `DISTINCT` `provinsi_id`, `provinsi`
+FROM `wilayah`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `DISTINCT` `provinsi_id`, `provinsi`
+FROM `wilayah`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `DISTINCT` `provinsi_id`, `provinsi`
+FROM `wilayah`', [], false)
+ 4 APPPATH\Controllers\Masyarakat.php(58): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->getProvinsi()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 07:04:38 --> [Caused by] mysqli_sql_exception: Unknown column 'DISTINCT' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `DISTINCT` `provinsi_id`, `provinsi`
+FROM `wilayah`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `DISTINCT` `provinsi_id`, `provinsi`
+FROM `wilayah`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `DISTINCT` `provinsi_id`, `provinsi`
+FROM `wilayah`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `DISTINCT` `provinsi_id`, `provinsi`
+FROM `wilayah`', [], false)
+ 5 APPPATH\Controllers\Masyarakat.php(58): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->getProvinsi()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+ERROR - 2025-08-05 07:06:38 --> mysqli_sql_exception: Unknown column 'lokasi_lat' in 'field list' in C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `lokasi_...', 0)
+#1 C:\Users\User\Music\dr\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lokasi_...')
+#2 C:\Users\User\Music\dr\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lokasi_...')
+#3 C:\Users\User\Music\dr\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lokasi_...', Array, false)
+#4 C:\Users\User\Music\dr\app\Controllers\Masyarakat.php(84): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\User\Music\dr\system\CodeIgniter.php(933): App\Controllers\Masyarakat->getKoordinatKabupaten('21.71')
+#6 C:\Users\User\Music\dr\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+#7 C:\Users\User\Music\dr\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Users\User\Music\dr\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\Users\User\Music\dr\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\Users\User\Music\dr\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\Users\User\Music\dr\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#12 {main}
+CRITICAL - 2025-08-05 07:06:38 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'lokasi_lat' in 'field list'
+[Method: GET, Route: masyarakat/get_koordinat_kabupaten/21.71]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lokasi_lat` as `lat`, `lokasi_lng` as `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = :kabupaten_id:', [...], false)
+ 2 APPPATH\Controllers\Masyarakat.php(84): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->getKoordinatKabupaten('21.71')
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 07:06:38 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'lokasi_lat' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lokasi_lat` as `lat`, `lokasi_lng` as `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'21.71\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lokasi_lat` as `lat`, `lokasi_lng` as `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'21.71\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lokasi_lat` as `lat`, `lokasi_lng` as `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = :kabupaten_id:', [...], false)
+ 4 APPPATH\Controllers\Masyarakat.php(84): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->getKoordinatKabupaten('21.71')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 07:06:38 --> [Caused by] mysqli_sql_exception: Unknown column 'lokasi_lat' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `lokasi_lat` as `lat`, `lokasi_lng` as `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'21.71\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lokasi_lat` as `lat`, `lokasi_lng` as `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'21.71\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lokasi_lat` as `lat`, `lokasi_lng` as `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'21.71\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lokasi_lat` as `lat`, `lokasi_lng` as `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = :kabupaten_id:', [...], false)
+ 5 APPPATH\Controllers\Masyarakat.php(84): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->getKoordinatKabupaten('21.71')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+ERROR - 2025-08-05 07:06:51 --> mysqli_sql_exception: Unknown column 'lokasi_lat' in 'field list' in C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `lokasi_...', 0)
+#1 C:\Users\User\Music\dr\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lokasi_...')
+#2 C:\Users\User\Music\dr\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lokasi_...')
+#3 C:\Users\User\Music\dr\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lokasi_...', Array, false)
+#4 C:\Users\User\Music\dr\app\Controllers\Masyarakat.php(84): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\User\Music\dr\system\CodeIgniter.php(933): App\Controllers\Masyarakat->getKoordinatKabupaten('21.71')
+#6 C:\Users\User\Music\dr\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+#7 C:\Users\User\Music\dr\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Users\User\Music\dr\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\Users\User\Music\dr\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\Users\User\Music\dr\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\Users\User\Music\dr\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#12 {main}
+CRITICAL - 2025-08-05 07:06:51 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'lokasi_lat' in 'field list'
+[Method: GET, Route: masyarakat/get_koordinat_kabupaten/21.71]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lokasi_lat` as `lat`, `lokasi_lng` as `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = :kabupaten_id:', [...], false)
+ 2 APPPATH\Controllers\Masyarakat.php(84): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->getKoordinatKabupaten('21.71')
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 07:06:51 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'lokasi_lat' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lokasi_lat` as `lat`, `lokasi_lng` as `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'21.71\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lokasi_lat` as `lat`, `lokasi_lng` as `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'21.71\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lokasi_lat` as `lat`, `lokasi_lng` as `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = :kabupaten_id:', [...], false)
+ 4 APPPATH\Controllers\Masyarakat.php(84): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->getKoordinatKabupaten('21.71')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 07:06:51 --> [Caused by] mysqli_sql_exception: Unknown column 'lokasi_lat' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `lokasi_lat` as `lat`, `lokasi_lng` as `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'21.71\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lokasi_lat` as `lat`, `lokasi_lng` as `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'21.71\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lokasi_lat` as `lat`, `lokasi_lng` as `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'21.71\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lokasi_lat` as `lat`, `lokasi_lng` as `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = :kabupaten_id:', [...], false)
+ 5 APPPATH\Controllers\Masyarakat.php(84): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->getKoordinatKabupaten('21.71')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 07:15:50 --> Error: Call to undefined method App\Controllers\Masyarakat::getUser()
+[Method: GET, Route: masyarakat/get_koordinat_kabupaten/21.71]
+in APPPATH\Controllers\Masyarakat.php on line 82.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->getKoordinatKabupaten('21.71')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 07:15:59 --> Error: Call to undefined method App\Controllers\Masyarakat::getUser()
+[Method: GET, Route: masyarakat/get_koordinat_kabupaten/17.03]
+in APPPATH\Controllers\Masyarakat.php on line 82.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->getKoordinatKabupaten('17.03')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+ERROR - 2025-08-05 07:17:14 --> mysqli_sql_exception: Unknown column 'lat' in 'field list' in C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `lat`, `...', 0)
+#1 C:\Users\User\Music\dr\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lat`, `...')
+#2 C:\Users\User\Music\dr\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lat`, `...')
+#3 C:\Users\User\Music\dr\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lat`, `...', Array, false)
+#4 C:\Users\User\Music\dr\app\Controllers\Masyarakat.php(84): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\User\Music\dr\system\CodeIgniter.php(933): App\Controllers\Masyarakat->getKoordinatKabupaten('21.71')
+#6 C:\Users\User\Music\dr\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+#7 C:\Users\User\Music\dr\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Users\User\Music\dr\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\Users\User\Music\dr\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\Users\User\Music\dr\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\Users\User\Music\dr\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#12 {main}
+CRITICAL - 2025-08-05 07:17:14 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'lat' in 'field list'
+[Method: GET, Route: masyarakat/get_koordinat_kabupaten/21.71]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lat`, `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = :kabupaten_id:', [...], false)
+ 2 APPPATH\Controllers\Masyarakat.php(84): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->getKoordinatKabupaten('21.71')
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 07:17:14 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'lat' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lat`, `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'21.71\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lat`, `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'21.71\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lat`, `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = :kabupaten_id:', [...], false)
+ 4 APPPATH\Controllers\Masyarakat.php(84): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->getKoordinatKabupaten('21.71')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 07:17:14 --> [Caused by] mysqli_sql_exception: Unknown column 'lat' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `lat`, `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'21.71\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lat`, `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'21.71\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lat`, `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'21.71\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lat`, `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = :kabupaten_id:', [...], false)
+ 5 APPPATH\Controllers\Masyarakat.php(84): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->getKoordinatKabupaten('21.71')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+ERROR - 2025-08-05 07:17:23 --> mysqli_sql_exception: Unknown column 'lat' in 'field list' in C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `lat`, `...', 0)
+#1 C:\Users\User\Music\dr\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lat`, `...')
+#2 C:\Users\User\Music\dr\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lat`, `...')
+#3 C:\Users\User\Music\dr\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lat`, `...', Array, false)
+#4 C:\Users\User\Music\dr\app\Controllers\Masyarakat.php(84): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\User\Music\dr\system\CodeIgniter.php(933): App\Controllers\Masyarakat->getKoordinatKabupaten('11.01')
+#6 C:\Users\User\Music\dr\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+#7 C:\Users\User\Music\dr\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Users\User\Music\dr\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\Users\User\Music\dr\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\Users\User\Music\dr\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\Users\User\Music\dr\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#12 {main}
+CRITICAL - 2025-08-05 07:17:23 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'lat' in 'field list'
+[Method: GET, Route: masyarakat/get_koordinat_kabupaten/11.01]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lat`, `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = :kabupaten_id:', [...], false)
+ 2 APPPATH\Controllers\Masyarakat.php(84): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->getKoordinatKabupaten('11.01')
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 07:17:23 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'lat' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lat`, `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'11.01\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lat`, `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'11.01\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lat`, `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = :kabupaten_id:', [...], false)
+ 4 APPPATH\Controllers\Masyarakat.php(84): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->getKoordinatKabupaten('11.01')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 07:17:23 --> [Caused by] mysqli_sql_exception: Unknown column 'lat' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `lat`, `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'11.01\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lat`, `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'11.01\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lat`, `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = \'11.01\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `lat`, `lng`
+FROM `wilayah`
+WHERE `kabupaten_id` = :kabupaten_id:', [...], false)
+ 5 APPPATH\Controllers\Masyarakat.php(84): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->getKoordinatKabupaten('11.01')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 08:02:42 --> ErrorException: Undefined array key "foto"
+[Method: POST, Route: masyarakat/update]
+in APPPATH\Controllers\Masyarakat.php on line 101.
+ 1 APPPATH\Controllers\Masyarakat.php(101): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "foto"', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Masyarakat.php', 101)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->update()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 08:04:28 --> CodeIgniter\Database\Exceptions\DatabaseException: Updates are not allowed unless they contain a "where" or "like" clause.
+[Method: POST, Route: masyarakat/update]
+in SYSTEMPATH\Model.php on line 456.
+ 1 SYSTEMPATH\BaseModel.php(1031): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH\Model.php(863): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH\Controllers\Masyarakat.php(109): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->update()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 09:20:51 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "["6891c8847725e-HimbauanDarurat3.png""
+[Method: GET, Route: uploads/foto_bukti/%5B%226891c8847725e-HimbauanDarurat3.png%22]
+in SYSTEMPATH\Router\Router.php on line 741.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('uploads/foto_bukti/["6891c8847725e-HimbauanDarurat3.png"')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('uploads/foto_bukti/["6891c8847725e-HimbauanDarurat3.png"')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 09:20:51 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: ""6891c8847804a-olshop-erd.drawio.png"]"
+[Method: GET, Route: uploads/foto_bukti/%226891c8847804a-olshop-erd.drawio.png%22%5D]
+in SYSTEMPATH\Router\Router.php on line 741.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('uploads/foto_bukti/"6891c8847804a-olshop-erd.drawio.png"]')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('uploads/foto_bukti/"6891c8847804a-olshop-erd.drawio.png"]')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 09:22:31 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "["6891c8847725e-HimbauanDarurat3.png""
+[Method: GET, Route: uploads/foto_bukti/%5B%226891c8847725e-HimbauanDarurat3.png%22]
+in SYSTEMPATH\Router\Router.php on line 741.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('uploads/foto_bukti/["6891c8847725e-HimbauanDarurat3.png"')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('uploads/foto_bukti/["6891c8847725e-HimbauanDarurat3.png"')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 09:22:31 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: ""6891c8847804a-olshop-erd.drawio.png"]"
+[Method: GET, Route: uploads/foto_bukti/%226891c8847804a-olshop-erd.drawio.png%22%5D]
+in SYSTEMPATH\Router\Router.php on line 741.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('uploads/foto_bukti/"6891c8847804a-olshop-erd.drawio.png"]')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('uploads/foto_bukti/"6891c8847804a-olshop-erd.drawio.png"]')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 09:39:14 --> ArgumentCountError: Too few arguments to function App\Models\M_laporan::getLaporanByUser(), 1 passed in C:\Users\User\Music\dr\app\Controllers\Masyarakat.php on line 142 and exactly 2 expected
+[Method: GET, Route: masyarakat/detail/6]
+in APPPATH\Models\M_laporan.php on line 44.
+ 1 APPPATH\Controllers\Masyarakat.php(142): App\Models\M_laporan->getLaporanByUser('6')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->detail('6')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+ERROR - 2025-08-05 13:03:27 --> mysqli_sql_exception: MySQL server has gone away in C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\User\Music\dr\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\User\Music\dr\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\User\Music\dr\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\User\Music\dr\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\User\Music\dr\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\User\Music\dr\app\Controllers\Masyarakat.php(132): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\User\Music\dr\system\CodeIgniter.php(933): App\Controllers\Masyarakat->riwayat()
+#8 C:\Users\User\Music\dr\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+#9 C:\Users\User\Music\dr\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\User\Music\dr\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\User\Music\dr\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\User\Music\dr\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\User\Music\dr\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#14 {main}
+CRITICAL - 2025-08-05 13:03:27 --> CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away
+[Method: GET, Route: masyarakat/riwayat]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `laporan`
+WHERE `id_user` IS NULL
+ORDER BY `waktu_lapor` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Masyarakat.php(132): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->riwayat()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 13:03:27 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `laporan`
+WHERE `id_user` IS NULL
+ORDER BY `waktu_lapor` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `laporan`
+WHERE `id_user` IS NULL
+ORDER BY `waktu_lapor` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `laporan`
+WHERE `id_user` IS NULL
+ORDER BY `waktu_lapor` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Masyarakat.php(132): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->riwayat()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 13:03:27 --> [Caused by] mysqli_sql_exception: MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `laporan`
+WHERE `id_user` IS NULL
+ORDER BY `waktu_lapor` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `laporan`
+WHERE `id_user` IS NULL
+ORDER BY `waktu_lapor` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `laporan`
+WHERE `id_user` IS NULL
+ORDER BY `waktu_lapor` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `laporan`
+WHERE `id_user` IS NULL
+ORDER BY `waktu_lapor` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Masyarakat.php(132): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->riwayat()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 13:07:58 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: masyarakat/profil]
+in APPPATH\Views\masyarakat\profile.php on line 56.
+ 1 APPPATH\Views\masyarakat\profile.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\Users\\User\\Music\\dr\\app\\Views\\masyarakat\\profile.php', 56)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\masyarakat\\profile.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('masyarakat/profile', [], true)
+ 5 APPPATH\Controllers\Masyarakat.php(54): view('masyarakat/profile', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->profil()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 13:30:17 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: masyarakat/profil]
+in APPPATH\Views\masyarakat\profile.php on line 56.
+ 1 APPPATH\Views\masyarakat\profile.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\Users\\User\\Music\\dr\\app\\Views\\masyarakat\\profile.php', 56)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\masyarakat\\profile.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('masyarakat/profile', [], true)
+ 5 APPPATH\Controllers\Masyarakat.php(54): view('masyarakat/profile', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->profil()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 13:54:56 --> ErrorException: Undefined variable $item
+[Method: GET, Route: masyarakat]
+in APPPATH\Views\masyarakat\dashboard.php on line 66.
+ 1 APPPATH\Views\masyarakat\dashboard.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $item', 'C:\\Users\\User\\Music\\dr\\app\\Views\\masyarakat\\dashboard.php', 66)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\masyarakat\\dashboard.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('masyarakat/dashboard', [], true)
+ 5 APPPATH\Controllers\Masyarakat.php(37): view('masyarakat/dashboard', [])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+ERROR - 2025-08-05 13:55:46 --> mysqli_sql_exception: Unknown column 'h.id_instansi' in 'on clause' in C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php(327): mysqli->query('\r\n            S...', 0)
+#1 C:\Users\User\Music\dr\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 C:\Users\User\Music\dr\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 C:\Users\User\Music\dr\app\Controllers\Masyarakat.php(26): CodeIgniter\Database\BaseConnection->query('\r\n            S...', Array)
+#4 C:\Users\User\Music\dr\system\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+#5 C:\Users\User\Music\dr\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+#6 C:\Users\User\Music\dr\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\Users\User\Music\dr\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\Users\User\Music\dr\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\Users\User\Music\dr\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\Users\User\Music\dr\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#11 {main}
+CRITICAL - 2025-08-05 13:55:46 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'h.id_instansi' in 'on clause'
+[Method: GET, Route: masyarakat]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 APPPATH\Controllers\Masyarakat.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT h.judul, h.deskripsi, h.waktu_lapor, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = ? AND h.kabupaten_id = ?
+            ORDER BY h.waktu_lapor DESC
+        ', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 13:55:46 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'h.id_instansi' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT h.judul, h.deskripsi, h.waktu_lapor, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.waktu_lapor DESC
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT h.judul, h.deskripsi, h.waktu_lapor, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.waktu_lapor DESC
+        ')
+ 3 APPPATH\Controllers\Masyarakat.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT h.judul, h.deskripsi, h.waktu_lapor, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = ? AND h.kabupaten_id = ?
+            ORDER BY h.waktu_lapor DESC
+        ', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 13:55:46 --> [Caused by] mysqli_sql_exception: Unknown column 'h.id_instansi' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('
+            SELECT h.judul, h.deskripsi, h.waktu_lapor, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.waktu_lapor DESC
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT h.judul, h.deskripsi, h.waktu_lapor, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.waktu_lapor DESC
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT h.judul, h.deskripsi, h.waktu_lapor, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = NULL AND h.kabupaten_id = NULL
+            ORDER BY h.waktu_lapor DESC
+        ')
+ 4 APPPATH\Controllers\Masyarakat.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT h.judul, h.deskripsi, h.waktu_lapor, i.nama_instansi
+            FROM laporan h
+            JOIN instansi i ON h.id_instansi = i.id_instansi
+            WHERE h.provinsi_id = ? AND h.kabupaten_id = ?
+            ORDER BY h.waktu_lapor DESC
+        ', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 13:57:51 --> ErrorException: Undefined variable $kab
+[Method: GET, Route: masyarakat]
+in APPPATH\Views\masyarakat\dashboard.php on line 66.
+ 1 APPPATH\Views\masyarakat\dashboard.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $kab', 'C:\\Users\\User\\Music\\dr\\app\\Views\\masyarakat\\dashboard.php', 66)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\masyarakat\\dashboard.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('masyarakat/dashboard', [], true)
+ 5 APPPATH\Controllers\Masyarakat.php(42): view('masyarakat/dashboard', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 13:58:11 --> ErrorException: Undefined variable $kabId
+[Method: GET, Route: masyarakat]
+in APPPATH\Views\masyarakat\dashboard.php on line 66.
+ 1 APPPATH\Views\masyarakat\dashboard.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $kabId', 'C:\\Users\\User\\Music\\dr\\app\\Views\\masyarakat\\dashboard.php', 66)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\masyarakat\\dashboard.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('masyarakat/dashboard', [], true)
+ 5 APPPATH\Controllers\Masyarakat.php(42): view('masyarakat/dashboard', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 14:00:03 --> ErrorException: Undefined variable $kabupaten
+[Method: GET, Route: masyarakat]
+in APPPATH\Views\masyarakat\dashboard.php on line 66.
+ 1 APPPATH\Views\masyarakat\dashboard.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $kabupaten', 'C:\\Users\\User\\Music\\dr\\app\\Views\\masyarakat\\dashboard.php', 66)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\masyarakat\\dashboard.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('masyarakat/dashboard', [], true)
+ 5 APPPATH\Controllers\Masyarakat.php(42): view('masyarakat/dashboard', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 14:06:18 --> ErrorException: Undefined variable $user
+[Method: GET, Route: masyarakat]
+in APPPATH\Controllers\Masyarakat.php on line 44.
+ 1 APPPATH\Controllers\Masyarakat.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $user', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Masyarakat.php', 44)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 14:24:24 --> ErrorException: Undefined variable $provinsi
+[Method: POST, Route: login/aksi_login]
+in APPPATH\Controllers\Login.php on line 69.
+ 1 APPPATH\Controllers\Login.php(69): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $provinsi', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Login.php', 69)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->aksi_login()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+ERROR - 2025-08-05 14:26:58 --> mysqli_sql_exception: Unknown column 'id_provinsi' in 'field list' in C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT id_provi...', 0)
+#1 C:\Users\User\Music\dr\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT id_provi...')
+#2 C:\Users\User\Music\dr\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT id_provi...')
+#3 C:\Users\User\Music\dr\app\Controllers\Login.php(67): CodeIgniter\Database\BaseConnection->query('SELECT id_provi...', Array)
+#4 C:\Users\User\Music\dr\system\CodeIgniter.php(933): App\Controllers\Login->aksi_login()
+#5 C:\Users\User\Music\dr\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#6 C:\Users\User\Music\dr\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\Users\User\Music\dr\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\Users\User\Music\dr\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\Users\User\Music\dr\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\Users\User\Music\dr\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#11 {main}
+CRITICAL - 2025-08-05 14:26:58 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'id_provinsi' in 'field list'
+[Method: POST, Route: login/aksi_login]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 APPPATH\Controllers\Login.php(67): CodeIgniter\Database\BaseConnection->query('SELECT id_provinsi, id_kabupaten FROM user WHERE id_user = ?', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->aksi_login()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 14:26:58 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'id_provinsi' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT id_provinsi, id_kabupaten FROM user WHERE id_user = \'6\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT id_provinsi, id_kabupaten FROM user WHERE id_user = \'6\'')
+ 3 APPPATH\Controllers\Login.php(67): CodeIgniter\Database\BaseConnection->query('SELECT id_provinsi, id_kabupaten FROM user WHERE id_user = ?', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->aksi_login()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 14:26:58 --> [Caused by] mysqli_sql_exception: Unknown column 'id_provinsi' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT id_provinsi, id_kabupaten FROM user WHERE id_user = \'6\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT id_provinsi, id_kabupaten FROM user WHERE id_user = \'6\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT id_provinsi, id_kabupaten FROM user WHERE id_user = \'6\'')
+ 4 APPPATH\Controllers\Login.php(67): CodeIgniter\Database\BaseConnection->query('SELECT id_provinsi, id_kabupaten FROM user WHERE id_user = ?', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->aksi_login()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+ERROR - 2025-08-05 14:27:30 --> mysqli_sql_exception: Unknown column 'id_provinsi' in 'field list' in C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT id_provi...', 0)
+#1 C:\Users\User\Music\dr\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT id_provi...')
+#2 C:\Users\User\Music\dr\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT id_provi...')
+#3 C:\Users\User\Music\dr\app\Controllers\Login.php(67): CodeIgniter\Database\BaseConnection->query('SELECT id_provi...', Array)
+#4 C:\Users\User\Music\dr\system\CodeIgniter.php(933): App\Controllers\Login->aksi_login()
+#5 C:\Users\User\Music\dr\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#6 C:\Users\User\Music\dr\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\Users\User\Music\dr\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\Users\User\Music\dr\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\Users\User\Music\dr\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\Users\User\Music\dr\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#11 {main}
+CRITICAL - 2025-08-05 14:27:30 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'id_provinsi' in 'field list'
+[Method: POST, Route: login/aksi_login]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 APPPATH\Controllers\Login.php(67): CodeIgniter\Database\BaseConnection->query('SELECT id_provinsi, id_kabupaten FROM user WHERE id_user = ?', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->aksi_login()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 14:27:30 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'id_provinsi' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT id_provinsi, id_kabupaten FROM user WHERE id_user = \'6\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT id_provinsi, id_kabupaten FROM user WHERE id_user = \'6\'')
+ 3 APPPATH\Controllers\Login.php(67): CodeIgniter\Database\BaseConnection->query('SELECT id_provinsi, id_kabupaten FROM user WHERE id_user = ?', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->aksi_login()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 14:27:30 --> [Caused by] mysqli_sql_exception: Unknown column 'id_provinsi' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT id_provinsi, id_kabupaten FROM user WHERE id_user = \'6\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT id_provinsi, id_kabupaten FROM user WHERE id_user = \'6\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT id_provinsi, id_kabupaten FROM user WHERE id_user = \'6\'')
+ 4 APPPATH\Controllers\Login.php(67): CodeIgniter\Database\BaseConnection->query('SELECT id_provinsi, id_kabupaten FROM user WHERE id_user = ?', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->aksi_login()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 14:30:57 --> ErrorException: Undefined variable $user
+[Method: GET, Route: masyarakat]
+in APPPATH\Controllers\Masyarakat.php on line 41.
+ 1 APPPATH\Controllers\Masyarakat.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $user', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Masyarakat.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 14:31:38 --> ErrorException: Undefined variable $user
+[Method: GET, Route: masyarakat]
+in APPPATH\Controllers\Masyarakat.php on line 43.
+ 1 APPPATH\Controllers\Masyarakat.php(43): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $user', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Masyarakat.php', 43)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 14:33:58 --> ErrorException: Undefined variable $user
+[Method: GET, Route: masyarakat]
+in APPPATH\Controllers\Masyarakat.php on line 22.
+ 1 APPPATH\Controllers\Masyarakat.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $user', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Masyarakat.php', 22)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 14:34:10 --> ErrorException: Trying to access array offset on value of type int
+[Method: GET, Route: masyarakat]
+in APPPATH\Controllers\Masyarakat.php on line 22.
+ 1 APPPATH\Controllers\Masyarakat.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type int', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Masyarakat.php', 22)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 14:34:45 --> ErrorException: Undefined variable $provId
+[Method: GET, Route: masyarakat]
+in APPPATH\Controllers\Masyarakat.php on line 44.
+ 1 APPPATH\Controllers\Masyarakat.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $provId', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Masyarakat.php', 44)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 14:35:07 --> ErrorException: Undefined variable $prov
+[Method: GET, Route: masyarakat]
+in APPPATH\Controllers\Masyarakat.php on line 53.
+ 1 APPPATH\Controllers\Masyarakat.php(53): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $prov', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Masyarakat.php', 53)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-05 14:35:31 --> ErrorException: Attempt to read property "provinsi" on array
+[Method: GET, Route: masyarakat]
+in APPPATH\Controllers\Masyarakat.php on line 53.
+ 1 APPPATH\Controllers\Masyarakat.php(53): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "provinsi" on array', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Masyarakat.php', 53)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')

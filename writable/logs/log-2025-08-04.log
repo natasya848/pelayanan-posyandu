@@ -1,0 +1,253 @@
+CRITICAL - 2025-08-04 07:27:16 --> ErrorException: Undefined variable $intansi
+[Method: GET, Route: instansi/edit/1]
+in APPPATH\Views\instansi\edit_instansi.php on line 34.
+ 1 APPPATH\Views\instansi\edit_instansi.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intansi', 'C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\edit_instansi.php', 34)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\edit_instansi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('instansi/edit_instansi', [], true)
+ 5 APPPATH\Controllers\Instansi.php(67): view('instansi/edit_instansi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Instansi->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Instansi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-04 07:27:41 --> ErrorException: Undefined variable $intansi
+[Method: GET, Route: instansi/edit/1]
+in APPPATH\Views\instansi\edit_instansi.php on line 34.
+ 1 APPPATH\Views\instansi\edit_instansi.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intansi', 'C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\edit_instansi.php', 34)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\edit_instansi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('instansi/edit_instansi', [], true)
+ 5 APPPATH\Controllers\Instansi.php(67): view('instansi/edit_instansi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Instansi->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Instansi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-04 07:28:19 --> ErrorException: Undefined variable $intansi
+[Method: GET, Route: instansi/edit/1]
+in APPPATH\Views\instansi\edit_instansi.php on line 34.
+ 1 APPPATH\Views\instansi\edit_instansi.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $intansi', 'C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\edit_instansi.php', 34)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\instansi\\edit_instansi.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('instansi/edit_instansi', [], true)
+ 5 APPPATH\Controllers\Instansi.php(67): view('instansi/edit_instansi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Instansi->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Instansi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-04 07:29:33 --> Error: Cannot use object of type stdClass as array
+[Method: GET, Route: instansi/edit/1]
+in APPPATH\Views\instansi\edit_instansi.php on line 43.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('instansi/edit_instansi', [], true)
+ 4 APPPATH\Controllers\Instansi.php(67): view('instansi/edit_instansi', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Instansi->edit('1')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Instansi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-04 07:29:54 --> Error: Cannot use object of type stdClass as array
+[Method: GET, Route: instansi/edit/1]
+in APPPATH\Views\instansi\edit_instansi.php on line 34.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('instansi/edit_instansi', [], true)
+ 4 APPPATH\Controllers\Instansi.php(67): view('instansi/edit_instansi', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Instansi->edit('1')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Instansi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-04 07:31:30 --> Error: Cannot use object of type stdClass as array
+[Method: GET, Route: instansi/edit/1]
+in APPPATH\Views\instansi\edit_instansi.php on line 114.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('instansi/edit_instansi', [], true)
+ 4 APPPATH\Controllers\Instansi.php(67): view('instansi/edit_instansi', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Instansi->edit('1')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Instansi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-04 07:57:53 --> ErrorException: Undefined variable $data
+[Method: GET, Route: home]
+in APPPATH\Controllers\Home.php on line 19.
+ 1 APPPATH\Controllers\Home.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Home.php', 19)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-04 07:58:09 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "partials/navbar.php"
+[Method: GET, Route: home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('partials/navbar.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('partials/navbar', [], true)
+ 3 APPPATH\Views\pageuser\index.php(650): view('partials/navbar')
+ 4 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\pageuser\\index.php')
+ 5 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pageuser/index', [], true)
+ 7 APPPATH\Controllers\Home.php(19): view('pageuser/index')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-04 07:59:17 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "ac/navbar.php"
+[Method: GET, Route: home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('ac/navbar.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ac/navbar', [], true)
+ 3 APPPATH\Views\pageuser\index.php(324): view('ac/navbar')
+ 4 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\pageuser\\index.php')
+ 5 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pageuser/index', [], true)
+ 7 APPPATH\Controllers\Home.php(19): view('pageuser/index')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-04 09:49:11 --> ErrorException: Undefined variable $db
+[Method: GET, Route: register]
+in APPPATH\Controllers\Register.php on line 12.
+ 1 APPPATH\Controllers\Register.php(12): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $db', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Register.php', 12)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Register->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Register))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-04 09:52:35 --> ErrorException: Undefined variable $db
+[Method: GET, Route: register]
+in APPPATH\Controllers\Register.php on line 13.
+ 1 APPPATH\Controllers\Register.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $db', 'C:\\Users\\User\\Music\\dr\\app\\Controllers\\Register.php', 13)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Register->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Register))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-04 09:52:42 --> ErrorException: Undefined variable $provinsi
+[Method: GET, Route: register]
+in APPPATH\Views\register.php on line 136.
+ 1 APPPATH\Views\register.php(136): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $provinsi', 'C:\\Users\\User\\Music\\dr\\app\\Views\\register.php', 136)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\dr\\app\\Views\\register.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('register', [], true)
+ 5 APPPATH\Controllers\Register.php(13): view('register')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Register->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Register))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-04 09:54:00 --> Error: Class "App\Models\WilayahModel" not found
+[Method: GET, Route: register]
+in APPPATH\Controllers\Register.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Register->index()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Register))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+ERROR - 2025-08-04 09:57:18 --> mysqli_sql_exception: Table 'darurat.wilayah_table' doesn't exist in C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT DISTINCT...', 0)
+#1 C:\Users\User\Music\dr\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT...')
+#2 C:\Users\User\Music\dr\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT...')
+#3 C:\Users\User\Music\dr\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT...', Array, false)
+#4 C:\Users\User\Music\dr\app\Models\M_wilayah.php(17): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\User\Music\dr\app\Controllers\Register.php(14): App\Models\M_wilayah->getProvinsi()
+#6 C:\Users\User\Music\dr\system\CodeIgniter.php(933): App\Controllers\Register->index()
+#7 C:\Users\User\Music\dr\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Register))
+#8 C:\Users\User\Music\dr\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Users\User\Music\dr\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\User\Music\dr\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Users\User\Music\dr\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Users\User\Music\dr\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#13 {main}
+CRITICAL - 2025-08-04 09:57:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'darurat.wilayah_table' doesn't exist
+[Method: GET, Route: register]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `provinsi_id`, `provinsi`
+FROM `wilayah_table`
+ORDER BY `provinsi` ASC', [], false)
+ 2 APPPATH\Models\M_wilayah.php(17): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Register.php(14): App\Models\M_wilayah->getProvinsi()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Register->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Register))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-04 09:57:18 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'darurat.wilayah_table' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT `provinsi_id`, `provinsi`
+FROM `wilayah_table`
+ORDER BY `provinsi` ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT `provinsi_id`, `provinsi`
+FROM `wilayah_table`
+ORDER BY `provinsi` ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `provinsi_id`, `provinsi`
+FROM `wilayah_table`
+ORDER BY `provinsi` ASC', [], false)
+ 4 APPPATH\Models\M_wilayah.php(17): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Register.php(14): App\Models\M_wilayah->getProvinsi()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Register->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Register))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-04 09:57:18 --> [Caused by] mysqli_sql_exception: Table 'darurat.wilayah_table' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT DISTINCT `provinsi_id`, `provinsi`
+FROM `wilayah_table`
+ORDER BY `provinsi` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT `provinsi_id`, `provinsi`
+FROM `wilayah_table`
+ORDER BY `provinsi` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT `provinsi_id`, `provinsi`
+FROM `wilayah_table`
+ORDER BY `provinsi` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `provinsi_id`, `provinsi`
+FROM `wilayah_table`
+ORDER BY `provinsi` ASC', [], false)
+ 5 APPPATH\Models\M_wilayah.php(17): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Register.php(14): App\Models\M_wilayah->getProvinsi()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Register->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Register))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')

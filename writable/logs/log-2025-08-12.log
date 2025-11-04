@@ -1,0 +1,112 @@
+ERROR - 2025-08-12 09:07:11 --> mysqli_sql_exception: Unknown column 'tanggal' in 'order clause' in C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\dr\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\User\Music\dr\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\User\Music\dr\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\User\Music\dr\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\User\Music\dr\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\User\Music\dr\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\User\Music\dr\app\Models\M_notifikasi.php(19): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\User\Music\dr\app\Controllers\Masyarakat.php(212): App\Models\M_notifikasi->getNotifByUser(14)
+#8 C:\Users\User\Music\dr\system\CodeIgniter.php(933): App\Controllers\Masyarakat->notifikasi()
+#9 C:\Users\User\Music\dr\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+#10 C:\Users\User\Music\dr\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\User\Music\dr\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\User\Music\dr\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\User\Music\dr\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\User\Music\dr\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#15 {main}
+CRITICAL - 2025-08-12 09:07:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tanggal' in 'order clause'
+[Method: GET, Route: masyarakat/notifikasi]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `notifikasi`
+WHERE `id_user` = :id_user:
+ORDER BY `tanggal` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\M_notifikasi.php(19): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Masyarakat.php(212): App\Models\M_notifikasi->getNotifByUser(14)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->notifikasi()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-12 09:07:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tanggal' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `notifikasi`
+WHERE `id_user` = 14
+ORDER BY `tanggal` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `notifikasi`
+WHERE `id_user` = 14
+ORDER BY `tanggal` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `notifikasi`
+WHERE `id_user` = :id_user:
+ORDER BY `tanggal` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\M_notifikasi.php(19): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Masyarakat.php(212): App\Models\M_notifikasi->getNotifByUser(14)
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->notifikasi()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-12 09:07:11 --> [Caused by] mysqli_sql_exception: Unknown column 'tanggal' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `notifikasi`
+WHERE `id_user` = 14
+ORDER BY `tanggal` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `notifikasi`
+WHERE `id_user` = 14
+ORDER BY `tanggal` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `notifikasi`
+WHERE `id_user` = 14
+ORDER BY `tanggal` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `notifikasi`
+WHERE `id_user` = :id_user:
+ORDER BY `tanggal` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\M_notifikasi.php(19): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Masyarakat.php(212): App\Models\M_notifikasi->getNotifByUser(14)
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->notifikasi()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-12 09:19:01 --> ArgumentCountError: Too few arguments to function App\Models\M_notifikasi::getNotifByUserOrRegion(), 1 passed in C:\Users\User\Music\dr\app\Controllers\Masyarakat.php on line 212 and exactly 3 expected
+[Method: GET, Route: masyarakat/notifikasi]
+in APPPATH\Models\M_notifikasi.php on line 15.
+ 1 APPPATH\Controllers\Masyarakat.php(212): App\Models\M_notifikasi->getNotifByUserOrRegion(14)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->notifikasi()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
+CRITICAL - 2025-08-12 09:20:37 --> ArgumentCountError: Too few arguments to function App\Models\M_notifikasi::getNotifByUserOrRegion(), 1 passed in C:\Users\User\Music\dr\app\Controllers\Masyarakat.php on line 212 and exactly 3 expected
+[Method: GET, Route: masyarakat/notifikasi]
+in APPPATH\Models\M_notifikasi.php on line 15.
+ 1 APPPATH\Controllers\Masyarakat.php(212): App\Models\M_notifikasi->getNotifByUserOrRegion(14)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->notifikasi()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\dr\\public\\index.php')
